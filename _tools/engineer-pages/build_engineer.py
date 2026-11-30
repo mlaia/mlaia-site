@@ -52,8 +52,8 @@ T = {
  "he": dict(
   path="/he/ai-engineer/", alt="/ai-engineer/", adoption="/he/ai-adoption/", predict="/he/predictive-intelligence/",
   ultrabot="https://ultrabot.ai/he/knowledge-assistant/", home="/?lang=he",
-  title="מהנדס AI לארגון: אסטרטגיה ופיתוח עד ייצור, בלי חצי שנה של גיוס | MLAIA",
-  desc="מהנדס AI של MLAIA משתלב בארגון שלכם, עם צוות מדעני AI מאחוריו: מיפוי מקרי שימוש, פיילוט שמגיע לייצור, RAG וסוכנים על המערכות שלכם, חיזוי, מדיניות שימוש לפי תיקון 13 והדרכת עובדים.",
+  title="מהנדס AI לארגון: Forward Deployed Engineer, בלי גיוס | MLAIA",
+  desc="מהנדס AI של MLAIA משתלב בארגון שלכם כ-Forward Deployed Engineer, עם צוות מדעני AI: מקרי שימוש, פיילוט עד ייצור, RAG וסוכנים, מדיניות לפי תיקון 13 והדרכה.",
   service="מהנדס AI לארגון", og="ai-engineer-he.png", locale="he_IL",
   kicker="מהנדס AI לארגון",
   h1='מהנדס AI לארגון שלכם, <span class="c-accent">בלי חצי שנה של גיוס.</span>',
@@ -113,8 +113,8 @@ T = {
  "en": dict(
   path="/ai-engineer/", alt="/he/ai-engineer/", adoption="/ai-adoption/", predict="/predictive-intelligence/",
   ultrabot="https://ultrabot.ai/knowledge-assistant/", home="/",
-  title="AI Engineer for Your Organisation, Without a Six-Month Hire | MLAIA",
-  desc="An MLAIA AI engineer embedded in your organisation, with a team of AI scientists behind them: use-case mapping, pilots that reach production, RAG and agents on your systems, forecasting, an Amendment 13 usage policy and staff training.",
+  title="Forward Deployed AI Engineer for Your Organisation | MLAIA",
+  desc="An MLAIA AI engineer embedded in your organisation as a Forward Deployed Engineer, backed by AI scientists: use cases, pilots to production, RAG, agents.",
   service="AI Engineer for Organisations", og="ai-engineer.png", locale="en_US",
   kicker="AI engineer for organisations",
   h1='An AI engineer for your organisation, <span class="c-accent">without a six-month hire.</span>',

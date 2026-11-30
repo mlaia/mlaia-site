@@ -95,7 +95,7 @@ Helping organisations put AI to work: mapping where AI pays off, choosing tools,
 
 - [AI Adoption for Organisations](https://www.mlaia.com/ai-adoption/) — use-case mapping, tool selection, AI usage policy, training, pilots and production
 - [הטמעת AI בארגון](https://www.mlaia.com/he/ai-adoption/) — the AI adoption page in Hebrew (the main version)
-- [AI Engineer for Your Organisation](https://www.mlaia.com/ai-engineer/) — an MLAIA AI engineer embedded in the organisation, backed by a team of AI scientists: use-case mapping, pilots that reach production, RAG and agents on your systems, forecasting, an Amendment 13 usage policy and staff training
+- [AI Engineer for Your Organisation](https://www.mlaia.com/ai-engineer/) — an MLAIA AI engineer embedded in the organisation, backed by a team of AI scientists: use-case mapping, pilots that reach production, RAG and agents on your systems, forecasting, an Amendment 13 usage policy and staff training; the Forward Deployed Engineer model, without a hire
 - [מהנדס AI לארגון](https://www.mlaia.com/he/ai-engineer/) — the AI engineer page in Hebrew (the main version)
 
 ## Related Sites
@@ -130,6 +130,7 @@ Neutral, encyclopedic reference articles on applied AI topics (Applied AI & Data
 - [The Ladder of Causality](https://www.mlaia.com/wiki/ladder-of-causality.html) — Pearl's three rungs (association, intervention, counterfactual): the question, notation, data needs and methods for each, with business and clinical examples
 - [Causal Inference in Healthcare and Medical AI](https://www.mlaia.com/wiki/causal-inference-healthcare.html) — Confounding by indication, immortal time bias, target trial emulation, propensity scores, why feature importance is not a treatment effect
 - [Uplift Modeling](https://www.mlaia.com/wiki/uplift-modeling.html) — The four customer types, two-model and S-, T-, X-learner approaches, Qini and uplift curves, the randomized holdout required, failure modes
+- [What Is a Forward Deployed Engineer (FDE)?](https://www.mlaia.com/wiki/forward-deployed-engineer.html) — Where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, how success is measured
 
 ## Blog Posts & Technical Content
 
