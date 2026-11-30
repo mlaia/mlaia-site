@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Google Analytics 4 with Consent Mode v2: denied until the visitor accepts -->
+<script src="/assets/ga-consent.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA</title>
+<meta name="description" content="What a Forward Deployed Engineer (FDE) is: where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, and how its success is measured.">
+<link rel="canonical" href="https://www.mlaia.com/wiki/forward-deployed-engineer.html">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="forward deployed engineer, FDE, AI engineer, AI adoption, enterprise AI, AI pilot to production, embedded engineer">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MLAIA">
+<meta property="og:title" content="What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA">
+<meta property="og:description" content="What a Forward Deployed Engineer (FDE) is: where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, and how its success is measured.">
+<meta property="og:url" content="https://www.mlaia.com/wiki/forward-deployed-engineer.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA">
+<meta name="twitter:description" content="What a Forward Deployed Engineer (FDE) is: where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, and how its success is measured.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=Martian+Mono:wdth,wght@87.5,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/mlaia-c.css">
+<link rel="stylesheet" href="/assets/c-reading.css">
+<script src="/assets/c-reading.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "What Is a Forward Deployed Engineer (FDE)?",
+      "description": "What a Forward Deployed Engineer (FDE) is: where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, and how its success is measured.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Yochai Edlitz",
+        "url": "https://www.mlaia.com/#person-yochai",
+        "jobTitle": "Founder & CEO, MLAIA"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MLAIA Data Science Ltd.",
+        "url": "https://www.mlaia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mlaia.com/assets/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mlaia.com/wiki/forward-deployed-engineer.html"
+      },
+      "keywords": "forward deployed engineer, FDE, AI engineer, AI adoption, enterprise AI, AI pilot to production, embedded engineer",
+      "articleSection": "Applied AI Wiki",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "MLAIA",
+        "url": "https://www.mlaia.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.mlaia.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Applied AI Wiki",
+          "item": "https://www.mlaia.com/wiki/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is a Forward Deployed Engineer (FDE)?",
+          "item": "https://www.mlaia.com/wiki/forward-deployed-engineer.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/site-shell.css"><script src="/assets/site-shell.js" defer></script></head>
+<body class="c-page c-reading" data-site-shell="true"><nav class="site-quick-nav" aria-label="Quick navigation"><a href="/" class="site-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span data-en="Home" data-he="בית">Home</span></a><a href="#contact" class="site-contact-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-en="Contact us" data-he="צרו קשר">Contact us</span></a></nav>
+
+<a class="skip-link c-skip" href="#main-content">Skip to main content</a>
+
+<!-- Custom cursor -->
+<div id="cd"></div>
+<div id="cr"></div>
+
+<!-- NAV -->
+<header class="c-nav" id="nav">
+  <div class="c-wrap c-nav__inner">
+    <a class="c-logo" href="../index.html">MLAIA<span class="c-logo__tag">Machine Learning &amp; AI Approach</span></a>
+    <button class="c-menu hamburger" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="c-nav-links nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#domains">Domains</a>
+      <a href="../blog.html">Blog</a>
+      <a href="index.html" aria-current="true">Wiki</a>
+      <a href="https://nextdemand.ai/" target="_blank" rel="noopener">NextDemand ↗</a>
+      <a href="https://ultrabot.ai/" target="_blank" rel="noopener">Ultrabot ↗</a>
+      <a class="c-btn" href="../index.html#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<header class="post-hero">
+  <div class="post-hero-orb"></div>
+  <div class="post-hero-inner">
+    <div class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">Wiki</a><span>/</span>Forward Deployed Engineer</div>
+    <div class="post-category-tag">Applied AI Wiki · AI Delivery</div>
+    <h1>What Is a Forward Deployed Engineer (FDE)?</h1>
+    <div class="post-meta">
+      <span>Applied AI Wiki — reference article</span><span class="post-meta-sep">—</span><span>Updated November 30, 2026</span><span class="post-meta-sep">—</span><span>MLAIA Data Science</span>
+    </div>
+  </div>
+</header>
+
+<!-- ARTICLE BODY -->
+<main id="main-content" class="post-body">
+  <div class="post-container">
+
+    <a href="index.html" class="back-link"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wiki Home</span></a>
+
+    <article class="post-content">
+
+      <p>A <strong>Forward Deployed Engineer (FDE)</strong> is a software or AI engineer who works inside a customer's organisation, next to the people who will use what is built, and is responsible for taking a technology from a promising demonstration to everyday use. The role combines three things that are usually split between different people: understanding the business problem, building and integrating the solution, and seeing it adopted in production.</p>
+
+      <h2>Where the term comes from</h2>
+      <p>The title was popularised by <strong>Palantir</strong>, which placed engineers on site with government and commercial customers. Those engineers adapted the company's platform to each customer's data, systems and workflows, while a separate product team built the shared core. Lessons from the field fed back into the product.</p>
+      <p>With generative AI the model spread. Foundation-model companies, including <strong>OpenAI</strong> and <strong>Anthropic</strong>, built forward-deployed teams to help enterprise customers turn general-purpose models into working systems. In Israel, the research firm STKI highlighted the role in its 2026 outlook for IT leaders (STKI, 2026).</p>
+
+      <h2>Why enterprise AI needs the role</h2>
+      <p>For most organisations the hard part of AI is no longer access to a capable model. It is everything around it: connecting to internal data and systems under the right permissions, deciding what the AI should and should not do, evaluating quality on real cases, assigning an owner, and changing how people work. Pilots often stall at exactly this point. The demonstration works, and then the project stops on integration, security review or the question of who maintains it. An FDE exists to close that gap.</p>
+
+      <h2>What a Forward Deployed Engineer does</h2>
+      <ul>
+        <li><strong>Learns the work as it is really done.</strong> Sits with the teams, follows the process end to end, and finds where time, errors or delays actually occur.</li>
+        <li><strong>Redesigns the workflow, not a single task.</strong> Decides, with the business owner, which steps stay with people because they need judgement or accountability, and which steps an agent or model can take on.</li>
+        <li><strong>Builds and integrates.</strong> Connects to the organisation's data and systems, builds the assistants, agents or models, and sets up evaluation on representative cases.</li>
+        <li><strong>Takes it to production.</strong> Handles permissions, monitoring, cost, security review and a named owner, so the system keeps working after the project ends.</li>
+        <li><strong>Drives adoption.</strong> Trains users, collects feedback, and iterates until the tool is part of the daily routine.</li>
+      </ul>
+
+      <h2>How it differs from related roles</h2>
+      <ul>
+        <li><strong>Management consultant.</strong> Recommends what to do and usually hands implementation to someone else. An FDE builds what is recommended and stays accountable for it running.</li>
+        <li><strong>Solutions or sales engineer.</strong> Works mainly before a sale, on demonstrations and technical fit. An FDE works after the decision, on delivery and adoption.</li>
+        <li><strong>Contract developer.</strong> Builds to a specification. An FDE helps write the specification and owns the outcome, not only the code.</li>
+        <li><strong>In-house AI engineer.</strong> Has deep knowledge of one organisation. An FDE brings patterns from many deployments, but has to hand knowledge over so the organisation is not dependent on them.</li>
+      </ul>
+
+      <h2>How success is measured</h2>
+      <p>The useful measures are about use and value rather than output. Typical ones are: whether the intended users work with the system regularly; the share of the workflow it handles; a business metric agreed in advance, such as handling time, backlog or forecast error; time from first mapping to production; and whether the organisation can run and change the system without the FDE. A polished demonstration or a number of prototypes is not, on its own, a measure of success.</p>
+
+      <h2>Common pitfalls</h2>
+      <ul>
+        <li><strong>No business owner.</strong> Without someone on the customer side who owns the process and the result, the work drifts back to a technical exercise.</li>
+        <li><strong>Dependency.</strong> If code, documentation and operating knowledge stay with the engineer, the organisation has rented a person rather than built a capability. Handover should be planned from the start.</li>
+        <li><strong>Scope creep.</strong> Embedded engineers are asked for everything. A ranked list of use cases, with success measures, keeps the work on what matters.</li>
+        <li><strong>Access delays.</strong> Data access and security approvals often take longer than building. They should start in the first week.</li>
+      </ul>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>A Forward Deployed Engineer is embedded with the customer and owns AI from the business problem to everyday use in production.</li>
+          <li>The term comes from Palantir and is now used by AI companies such as OpenAI and Anthropic for teams that deploy models with enterprise customers.</li>
+          <li>The role exists because the hard part of enterprise AI is integration, governance and adoption, not access to a model.</li>
+          <li>Success is measured by use and business value, not by demos.</li>
+          <li>A good FDE engagement ends with a system the organisation can run on its own.</li>
+        </ul>
+      </div>
+
+      <p class="consult-note">MLAIA provides this role as a service: an AI engineer embedded in your organisation, with a team of AI scientists behind them. See <a href="/ai-engineer/">AI engineer for organisations</a> or the <a href="/he/ai-engineer/">Hebrew page</a>. Related: <a href="/ai-adoption/">AI adoption in organisations</a>.</p>
+
+    </article>
+
+    <!-- Page footer nav -->
+    <div class="post-footer-nav">
+      <a href="index.html" class="back-link" style="margin-bottom:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All Wiki Articles</span></a>
+      <a href="/ai-engineer/" class="back-link" style="margin-bottom:0;flex-direction:row-reverse"><span>AI engineer for organisations</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform:rotate(180deg)" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<section class="site-contact" id="contact" aria-labelledby="site-contact-title"><div class="site-contact-inner"><div><p class="site-contact-kicker">MLAIA DATA SCIENCE</p><h2 id="site-contact-title">Tell us what<br>you’re working on.</h2><p>Share the problem, the data you have and what success would look like. We’ll discuss a practical next step.</p><p>Please don’t include confidential datasets, credentials or patient information.</p><p><a href="mailto:yochai@mlaia.com">yochai@mlaia.com</a><br>WhatsApp: <a href="https://wa.me/972524846282" target="_blank" rel="noopener">+972 52 484 6282</a></p></div><form class="site-inquiry" action="https://formspree.io/f/mvzdggyq" method="POST"><div class="site-contact-row"><label>Name<input name="name" autocomplete="name" required></label><label>Company<input name="company" autocomplete="organization"></label></div><label>Work email<input type="email" name="email" autocomplete="email" required></label><label>What would you like to solve?<textarea name="message" rows="4" required></textarea></label><p>Your inquiry is handled under our <a href="/privacy.html">Privacy Policy</a>.</p><button type="submit">Send project inquiry →</button><p role="status" class="site-inquiry-status"></p></form></div></section><footer class="c-footer">
+  <div class="c-wrap">
+    <div><span>&#169; 2025 MLAIA — Machine Learning &amp; AI Approach</span></div>
+    <nav aria-label="Footer">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#domains">Domains</a>
+      <a href="../blog.html">Blog</a>
+      <a href="index.html">Wiki</a>
+      <a href="https://nextdemand.ai/" target="_blank" rel="noopener">NextDemand ↗</a>
+      <a href="https://ultrabot.ai/" target="_blank" rel="noopener">Ultrabot ↗</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/accessibility.html">Accessibility</a>
+      <a href="/terms.html">Terms</a>
+      <button type="button" data-cookie-settings>Cookie preferences</button>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* CURSOR */
+(function(){
+  const cd=document.getElementById('cd');
+  const cr=document.getElementById('cr');
+  if(!cd||!cr)return;
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{
+    mx=e.clientX;my=e.clientY;
+    cd.style.left=mx+'px';cd.style.top=my+'px';
+  });
+  (function loop(){
+    rx+=(mx-rx)*.14;ry+=(my-ry)*.14;
+    cr.style.left=rx+'px';cr.style.top=ry+'px';
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('ch'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('ch'));
+  });
+  document.addEventListener('mousedown',()=>document.body.classList.add('ck'));
+  document.addEventListener('mouseup',()=>document.body.classList.remove('ck'));
+})();
+
+/* NAV SCROLL */
+const NAV=document.getElementById('nav');
+addEventListener('scroll',()=>NAV.classList.toggle('sc',scrollY>36));
+
+/* HAMBURGER */
+(function(){
+  const btn=document.querySelector('.hamburger');
+  const links=document.querySelector('.nav-links');
+  if(!btn||!links)return;
+  btn.addEventListener('click',()=>{
+    const isOpen=links.classList.toggle('open');
+    btn.classList.toggle('open');
+    btn.setAttribute('aria-expanded',isOpen);
+    document.body.style.overflow=isOpen?'hidden':'';
+  });
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    links.classList.remove('open');
+    btn.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.style.overflow='';
+  }));
+})();
+</script>
+</body>
+</html>

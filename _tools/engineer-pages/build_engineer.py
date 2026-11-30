@@ -67,11 +67,17 @@ T = {
          ("צריך מישהו אסטרטגי וגם מעשי","מי שמחליט מה שווה לבנות ומי שיודע לבנות את זה עד הסוף הם בדרך כלל שני אנשים שונים."),
          ("פיילוט שלא הגיע לייצור","ההדגמה עבדה, ואז נתקעה בהרשאות, בחיבור למערכות ובשאלה מי מתחזק אותה."),
          ("עובדים ב-ChatGPT בלי מדיניות","הכלים כבר בשימוש, ואין כללים ברורים מה מותר להכניס אליהם ומה אסור.")],
+  fde_k="לתפקיד יש שם", fde_h="Forward Deployed Engineer, בלי לגייס.",
+  fde_lead="מה ש-Palantir, ‏OpenAI ו-Anthropic קוראות לו Forward Deployed Engineer ‏(FDE): מהנדס שיושב אצל הלקוח ומוביל את ה-AI מהרעיון ועד לאופן שבו אנשים באמת עובדים. בישראל, STKI הצביעה על התפקיד הזה בתחזית שלה למנהלי IT לשנת 2026. זה התפקיד שמהנדס AI של MLAIA ממלא אצלכם.",
+  fdes=[("בתוך העסק","עובד עם הצוותים שלכם, לומד איך העבודה נעשית בפועל, ומתרגם בין הצד העסקי לצד ההנדסי."),
+        ("התהליך, לא רק המשימה","מחליט איתכם אילו שלבים נשארים אצל אנשים ובאילו סוכן או מודל נכנסים לפעולה, במקום לאטמט משימות בודדות."),
+        ("נמדד לפי אימוץ","אחראי לתוצאה מהמיפוי ועד הייצור. הצלחה היא שאנשים משתמשים בזה ושמדד עסקי משתנה, לא שהדמו עובד.")],
+  fde_link=("/wiki/forward-deployed-engineer.html","מה זה Forward Deployed Engineer? (באנגלית) ←"),
   get_k="מה מקבלים", get_h="המשימות מהמודעה, מהיום הראשון.",
   get_lead="אלה המשימות שמופיעות במודעות דרושים לתפקידי AI בארגונים. כך מהנדס של MLAIA מכסה אותן.",
   gets=[("מיפוי ותעדוף מקרי שימוש","עוברים על התהליכים והנתונים ומדרגים את מקרי השימוש לפי ערך וסיכון. יודעים מה לבנות קודם ומה לדחות.",[]),
         ("פיילוט שמגיע לייצור","פיילוט עם מדדי הצלחה שנקבעים מראש. מה שעובד עובר לייצור, עם הרשאות, ניטור ובעלות ברורה.",[]),
-        ("RAG, עוזרים וסוכנים","עוזרים וסוכני AI שמחוברים למערכות שכבר יש לכם: ERP, CRM, מסמכים ונהלים.",[("ultrabot","עוזרי ידע ארגוניים ב-Ultrabot",True)]),
+        ("RAG, עוזרים וסוכנים","עוזרים וסוכני AI שמחוברים למערכות שכבר יש לכם: ERP, CRM, מסמכים ונהלים.",[("ultrabot","עוזרי ידע ארגוניים ב-Ultrabot",True),("https://ultrabot.ai/he/in-app-assistants/","עוזרים בתוך המערכות והאפליקציות שלכם",True)]),
         ("חיזוי ומודלים על הנתונים","חיזוי ביקוש, מכירות, נטישה ומלאי, ומודלים שנבנים על הנתונים של הארגון.",[("predict","חיזוי וניתוח סיבתי ←",False),("https://nextdemand.ai/","NextDemand",True)]),
         ("מדיניות שימוש ואבטחה","מדיניות שימוש ב-AI ובנתונים, מותאמת לתיקון 13 לחוק הגנת הפרטיות ולנהלי אבטחת המידע שלכם.",[]),
         ("הדרכת עובדים לפי תפקיד","סדנאות וליווי לפי תפקיד, על משימות מהעבודה של כל צוות, בכלים שאושרו בארגון.",[("adoption","הטמעת AI בארגון ←",False)]),
@@ -91,7 +97,8 @@ T = {
          ("מפיילוט לייצור","מה שהוכיח את עצמו עובר לייצור, ואחריו מקרה השימוש הבא ברשימה."),
          ("במקביל לגיוס","אם אתם מגייסים, ממשיכים במקביל, ובסוף מעבירים את העבודה, הקוד והתיעוד לעובד החדש.")],
   faq_k="שאלות נפוצות", faq_h="תשובות ישירות.",
-  faq=[("אתם מחליפים גיוס?","לא. אפשר להתחיל עכשיו ולהמשיך לגייס במקביל. כשהעובד שלכם מגיע, אנחנו מעבירים לו את העבודה, הקוד והתיעוד, ואפשר להמשיך איתנו כצוות תומך."),
+  faq=[("זה מה שנקרא Forward Deployed Engineer?","כן. Forward Deployed Engineer ‏(FDE) הוא מהנדס שמשתלב אצל הלקוח ואחראי ל-AI מהבעיה העסקית ועד השימוש בייצור. מהנדס AI של MLAIA עובד באותה צורה, כשירות, בלי שתצטרכו לגייס."),
+       ("אתם מחליפים גיוס?","לא. אפשר להתחיל עכשיו ולהמשיך לגייס במקביל. כשהעובד שלכם מגיע, אנחנו מעבירים לו את העבודה, הקוד והתיעוד, ואפשר להמשיך איתנו כצוות תומך."),
        ("הנתונים יוצאים מהארגון?","לא חייבים. אפשר לבנות ולהריץ את הפתרונות בענן של הארגון או בשרתים שלו (on-prem), ולעבוד רק עם כלים ומודלים שאושרו אצלכם."),
        ("לאילו ארגונים זה מתאים?","לכל ארגון עם תהליכים ונתונים, גם כשהוא לא חברת טכנולוגיה: ביטוח ופיננסים, בריאות ופארמה, תעשייה, קמעונאות ויבוא, תחבורה ומגזר ציבורי."),
        ("יש התחייבות מינימלית?","מתחילים מחודש אחד של מיפוי ופיילוט. בסופו מחליטים יחד אם להמשיך, ובאיזה היקף."),
@@ -121,11 +128,17 @@ T = {
          ("You need strategic and hands-on","The person who decides what is worth building and the person who can build it end to end are usually two different people."),
          ("A pilot that never reached production","The demo worked, then it stalled on permissions, integration and the question of who maintains it."),
          ("Staff on ChatGPT without a policy","The tools are already in use, and there are no clear rules on what may go into them.")],
+  fde_k="The role has a name", fde_h="A Forward Deployed Engineer, without the hire.",
+  fde_lead="Palantir coined the term, and OpenAI and Anthropic now build whole teams of them: a Forward Deployed Engineer (FDE) works inside the customer's organisation and carries AI from the idea to the way people actually work. In Israel, STKI singled out the role in its 2026 outlook for IT leaders. It is the role an MLAIA AI engineer fills for you.",
+  fdes=[("Inside the business","Works with your teams, learns how the work is really done, and translates between the business side and engineering."),
+        ("The workflow, not just the task","Decides with you which steps stay with people and where an agent or model takes over, instead of automating isolated tasks."),
+        ("Measured on adoption","Owns the result from mapping to production. Success means people use it and a business number moves, not that a demo works.")],
+  fde_link=("/wiki/forward-deployed-engineer.html","What is a Forward Deployed Engineer? →"),
   get_k="What you get", get_h="The duties from the job ad, from day one.",
   get_lead="These are the duties listed in job ads for AI roles in organisations. This is how an MLAIA engineer covers them.",
   gets=[("Mapping and prioritising use cases","We go through your processes and data and rank use cases by value and risk, so you know what to build first and what to leave.",[]),
         ("A pilot that reaches production","A pilot with success measures set in advance. What works goes to production, with permissions, monitoring and clear ownership.",[]),
-        ("RAG, assistants and agents","AI assistants and agents connected to the systems you already run: ERP, CRM, documents and procedures.",[("ultrabot","Knowledge assistants on Ultrabot",True)]),
+        ("RAG, assistants and agents","AI assistants and agents connected to the systems you already run: ERP, CRM, documents and procedures.",[("ultrabot","Knowledge assistants on Ultrabot",True),("https://ultrabot.ai/in-app-assistants/","Assistants inside your own software",True)]),
         ("Forecasting and data models","Forecasts of demand, sales, churn and inventory, and models built on your organisation's data.",[("predict","Prediction & causal analysis →",False),("https://nextdemand.ai/","NextDemand",True)]),
         ("Usage policy and security","An AI and data usage policy aligned with Israel's Privacy Protection Law Amendment 13 and your security procedures.",[]),
         ("Training staff by role","Workshops and coaching by role, on tasks from each team's own work, in the tools your organisation approved.",[("adoption","AI adoption →",False)]),
@@ -145,7 +158,8 @@ T = {
          ("From pilot to production","What proves itself goes to production, then the next use case on the list."),
          ("Alongside hiring","If you are hiring, we work in parallel and hand the work, code and documentation to your new hire.")],
   faq_k="Common questions", faq_h="Straight answers.",
-  faq=[("Do you replace hiring?","No. You can start now and keep hiring in parallel. When your hire arrives we hand over the work, code and documentation, and you can keep us on as a supporting team."),
+  faq=[("Is this what is called a Forward Deployed Engineer?","Yes. A Forward Deployed Engineer (FDE) is an engineer embedded with the customer who owns AI from the business problem to everyday use in production. An MLAIA AI engineer works the same way, as a service, without you hiring one."),
+       ("Do you replace hiring?","No. You can start now and keep hiring in parallel. When your hire arrives we hand over the work, code and documentation, and you can keep us on as a supporting team."),
        ("Does our data leave the organisation?","It does not have to. The solutions can be built and run in your own cloud or on-prem, using only tools and models your organisation approved."),
        ("Which organisations is this for?","Any organisation with processes and data, including ones that are not tech companies: insurance and finance, health and pharma, manufacturing, retail and import, transport and the public sector."),
        ("Is there a minimum commitment?","We start with one month of mapping and a pilot. At the end of it we decide together whether to continue, and at what scope."),
@@ -211,6 +225,7 @@ def build(lang):
     arrow_in = "←" if he else "→"
     specs = "".join(f"<div><dt>{esc(a)}</dt><dd>{esc(b)}</dd></div>" for a, b in t["specs"])
     pains = "".join(f'<article class="c-cell"><span class="c-cell__num">{i:02d}</span><h3>{esc(h)}</h3><p>{esc(p)}</p></article>' for i, (h, p) in enumerate(t["pains"], 1))
+    fdes = "".join(f'<article class="c-cell"><h3>{esc(h)}</h3><p>{esc(p)}</p></article>' for h, p in t["fdes"])
     gets = ""
     for i, (h, p, links) in enumerate(t["gets"], 1):
         ls = "".join(link(t, k, x, ext) + " " for k, x, ext in links).strip()
@@ -256,10 +271,22 @@ def build(lang):
   </div>
 </section>
 
-<section class="c-sec c-sec--alt" id="what-you-get" aria-labelledby="get-title">
+<section class="c-sec c-sec--alt" id="fde" aria-labelledby="fde-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">02</span> {esc(t['get_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">02</span> {esc(t['fde_k'])}</p>
+      <h2 class="c-h2" id="fde-title">{esc(t['fde_h'])}</h2>
+      <p class="c-lead">{esc(t['fde_lead'])}</p>
+    </div>
+    <div class="c-cells">{fdes}</div>
+    <p class="c-links"><a class="c-link" href="{t['fde_link'][0]}">{esc(t['fde_link'][1])}</a></p>
+  </div>
+</section>
+
+<section class="c-sec" id="what-you-get" aria-labelledby="get-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">03</span> {esc(t['get_k'])}</p>
       <h2 class="c-h2" id="get-title">{esc(t['get_h'])}</h2>
       <p class="c-lead">{esc(t['get_lead'])}</p>
     </div>
@@ -269,10 +296,10 @@ def build(lang):
   </div>
 </section>
 
-<section class="c-sec" id="compare" aria-labelledby="compare-title">
+<section class="c-sec c-sec--alt" id="compare" aria-labelledby="compare-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">03</span> {esc(t['cmp_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">04</span> {esc(t['cmp_k'])}</p>
       <h2 class="c-h2" id="compare-title">{esc(t['cmp_h'])}</h2>
     </div>
     <div class="e-table-wrap">
@@ -286,20 +313,20 @@ def build(lang):
   </div>
 </section>
 
-<section class="c-sec c-sec--alt" id="how" aria-labelledby="how-title">
+<section class="c-sec" id="how" aria-labelledby="how-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">04</span> {esc(t['how_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">05</span> {esc(t['how_k'])}</p>
       <h2 class="c-h2" id="how-title">{esc(t['how_h'])}</h2>
     </div>
     <div class="c-steps e-steps">{steps}</div>
   </div>
 </section>
 
-<section class="c-sec" id="faq" aria-labelledby="faq-title">
+<section class="c-sec c-sec--alt" id="faq" aria-labelledby="faq-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">05</span> {esc(t['faq_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">06</span> {esc(t['faq_k'])}</p>
       <h2 class="c-h2" id="faq-title">{esc(t['faq_h'])}</h2>
     </div>
     <div class="c-faq">
