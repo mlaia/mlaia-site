@@ -73,6 +73,7 @@ T = {
         ('מדידה לפני ייצור', 'לפני שמשהו עולה לאוויר, מסכמים על סט בדיקה מהמקרים שלכם ועל קו בסיס שצריך לעבור, וממשיכים לנטר אחרי ההשקה.'),
         ("מעבר לצ'אט", 'חיזוי, אודיו ועיבוד אותות, ונתונים קליניים, לצד עוזרים וסוכנים.'),
         ('רץ איפה שהנתונים נמצאים', 'מודלים פתוחים בענן שלכם או on-prem כשהנתונים לא יכולים לצאת, רק עם כלים שהארגון אישר.')],
+  eval_link=("/he/ai-evaluation/","בדיקת AI לפני ואחרי ההשקה ←"),
   roles_k='התפקידים שאנחנו ממלאים', roles_h='תפקידי AI חדשים, בלי תקנים חדשים.',
   roles_lead='ארגונים מוסיפים תפקידים חדשים לעבודה עם סוכני AI, והתחזית של STKI למנהלי IT בישראל לשנת 2026 מונה כמה מהם. ארבעה הם כישורים ששותף יכול להביא לכל פרויקט. שניים צריכים להישאר בתוך הארגון.',
   roles=[('Forward Deployed Engineer', 'מטמיע AI בתהליך עבודה אמיתי אחד בכל פעם, מהמיפוי ועד הייצור. זה מהנדס ה-AI של MLAIA.'),
@@ -143,6 +144,7 @@ T = {
         ('Measured before production', 'Before anything goes live we agree on a test set from your own cases and a baseline to beat, and we keep monitoring after launch.'),
         ('Beyond chat', 'Forecasting, audio and signal processing, and clinical data, alongside assistants and agents.'),
         ('Runs where your data is', 'Open models in your own cloud or on-prem when data cannot leave, using only tools your organisation approved.')],
+  eval_link=("/ai-evaluation/","AI evaluation before and after launch →"),
   roles_k='The roles we fill', roles_h='New AI roles, without new headcount.',
   roles_lead="Organisations are adding new roles to work with AI agents, and STKI's 2026 outlook for Israeli IT leaders lists several of them. Four are skills a partner can bring to each project. Two should stay inside your organisation.",
   roles=[('Forward Deployed Engineer', 'Builds AI into one real workflow at a time, from mapping to production. That is the MLAIA AI engineer.'),
@@ -310,6 +312,7 @@ def build(lang):
       <p class="c-lead">{esc(t['roles_lead'])}</p>
     </div>
     <div class="c-cells">{roles}</div>
+    <p class="c-links"><a class="c-link" href="{t['eval_link'][0]}">{esc(t['eval_link'][1])}</a></p>
   </div>
 </section>
 
