@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="UTF-8"><script src="/assets/ga-consent.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>בדיקת AI לפני ואחרי ההשקה: סט בדיקה, קו בסיס וניטור | MLAIA</title><meta name="description" content="MLAIA בונה בדיקה ל-AI שלכם על המקרים שלכם: סט בדיקה עם תשובות ידועות, קו בסיס, השוואת מודלים ופרומפטים, וניטור אחרי ההשקה. לעוזרים, לסוכנים ולמודלי חיזוי."><meta name="robots" content="index, follow"><link rel="canonical" href="https://www.mlaia.com/he/ai-evaluation/"><link rel="alternate" hreflang="he" href="https://www.mlaia.com/he/ai-evaluation/"><link rel="alternate" hreflang="en" href="https://www.mlaia.com/ai-evaluation/"><link rel="alternate" hreflang="x-default" href="https://www.mlaia.com/ai-evaluation/"><meta property="og:title" content="בדיקת AI לפני ואחרי ההשקה: סט בדיקה, קו בסיס וניטור | MLAIA"><meta property="og:description" content="MLAIA בונה בדיקה ל-AI שלכם על המקרים שלכם: סט בדיקה עם תשובות ידועות, קו בסיס, השוואת מודלים ופרומפטים, וניטור אחרי ההשקה. לעוזרים, לסוכנים ולמודלי חיזוי."><meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:url" content="https://www.mlaia.com/he/ai-evaluation/"><meta property="og:image" content="https://www.mlaia.com/assets/og/ai-evaluation-he.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.mlaia.com/assets/og/ai-evaluation-he.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Heebo:wght@300..900&family=Martian+Mono:wdth,wght@87.5,300..600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/mlaia-c.css"><link rel="stylesheet" href="/assets/c-rtl.css"><script src="/assets/practice.js" defer></script><style>
+/* AI engineer page, design C: page-only pieces (shared system in /assets/mlaia-c.css) */
+.e-intro{max-width:40em}
+.c-hero__row p.e-audience{font:600 var(--c-fs-small)/1.5 var(--c-body);color:var(--c-fg);margin:0 0 14px}
+.e-cta{background:var(--c-bg-2)}
+.c-cell .c-links{margin-top:auto;padding-top:14px}
+.e-table-wrap{border-top:1px solid var(--c-rule)}
+.e-table{width:100%;border-collapse:collapse;font-size:var(--c-fs-small);line-height:1.5}
+.e-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.e-table th,.e-table td{padding:18px 20px;text-align:start;vertical-align:top;border-bottom:1px solid var(--c-rule)}
+.e-table thead th{font:500 12px/1.2 var(--c-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c-muted)}
+.e-table tbody th{width:22%;font:600 16px/1.35 var(--c-display);color:var(--c-fg)}
+.e-table td{color:var(--c-text)}
+.e-table .e-us{background:var(--c-bg-2);color:var(--c-fg)}
+.e-table thead .e-us{color:var(--c-blue);border-top:3px solid var(--c-blue)}
+.e-note{margin:18px 0 0;font-size:var(--c-fs-small);color:var(--c-muted)}
+.e-steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.e-steps .c-step__num{font-size:60px}
+.e-steps .c-step h3{font-size:21px}
+@media (max-width:1100px){
+  .e-steps{grid-template-columns:1fr}
+  .e-steps .c-step,.e-steps .c-step+.c-step{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:20px;padding:24px 0!important;border-left:0!important;border-right:0!important;border-bottom:1px solid var(--c-rule)}
+  .e-steps .c-step__num{grid-row:span 2;margin:0;font-size:52px}
+}
+@media (max-width:640px){
+  .e-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .e-table,.e-table tbody,.e-table tr,.e-table th,.e-table td{display:block;width:auto}
+  .e-table tr{padding:16px 0;border-bottom:1px solid var(--c-rule)}
+  .e-table tbody th{width:auto;padding:0 0 10px;border:0}
+  .e-table td{padding:10px 14px;border:0}
+  .e-table td::before{content:attr(data-label);display:block;margin-bottom:4px;font:500 11px/1.2 var(--c-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c-muted)}
+  .e-table td.e-us::before{color:var(--c-blue)}
+  .e-steps .c-step,.e-steps .c-step+.c-step{grid-template-columns:48px minmax(0,1fr);column-gap:14px}
+  .e-steps .c-step__num{font-size:40px}
+}
+</style><link rel="stylesheet" href="/assets/site-shell.css"><script src="/assets/site-shell.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"MLAIA בדיקת AI (AI evaluation)","serviceType":"בדיקת AI (AI evaluation)","description":"MLAIA בונה בדיקה ל-AI שלכם על המקרים שלכם: סט בדיקה עם תשובות ידועות, קו בסיס, השוואת מודלים ופרומפטים, וניטור אחרי ההשקה. לעוזרים, לסוכנים ולמודלי חיזוי.","url":"https://www.mlaia.com/he/ai-evaluation/","inLanguage":"he","areaServed":"IL","provider":{"@type":"Organization","@id":"https://www.mlaia.com/#organization","name":"MLAIA Data Science","url":"https://www.mlaia.com/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"he","mainEntity":[{"@type":"Question","name":"כבר בדקנו אותו. למה צריך עוד?","acceptedAnswer":{"@type":"Answer","text":"רוב הבדיקות לפני השקה הן כמה עשרות דוגמאות שנבחרו ביד. סט שנבנה מראש ממקרים אמיתיים, עם קו בסיס, מראה איך ה-AI מתמודד עם המקרים שלא חשבתם עליהם, ונותן מספר לעקוב אחריו אחרי ההשקה."}},{"@type":"Question","name":"אפשר לתת ל-AI אחר לבדוק את התשובות?","acceptedAnswer":{"@type":"Answer","text":"לפעמים. בדיקה אוטומטית שימושית כשיש הרבה תשובות, אבל צריך לאמת אותה מול בדיקה של מומחים על מדגם לפני שסומכים עליה. אנחנו משתמשים בשתיהן ומראים איפה הן לא מסכימות."}},{"@type":"Question","name":"אתם בודקים גם AI שמישהו אחר בנה?","acceptedAnswer":{"@type":"Answer","text":"כן. אפשר לבדוק עוזר, סוכן או מודל של ספק אחר, כל עוד אפשר להריץ אותו על סט הבדיקה."}},{"@type":"Question","name":"הנתונים יוצאים מהארגון?","acceptedAnswer":{"@type":"Answer","text":"לא חייבים. אפשר לבנות ולהריץ את הבדיקה בענן של הארגון או בשרתים שלו (on-prem), ולעבוד רק עם כלים ומודלים שאושרו אצלכם."}},{"@type":"Question","name":"מה נשאר אצלנו בסוף?","acceptedAnswer":{"@type":"Answer","text":"סט הבדיקה, כללי הניקוד, דוח שמשווה את האפשרויות לקו הבסיס, והגדרות הניטור. כולם שלכם."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MLAIA","item":"https://www.mlaia.com/"},{"@type":"ListItem","position":2,"name":"בדיקת AI","item":"https://www.mlaia.com/he/ai-evaluation/"}]}</script>
+</head>
+<body class="practice-page engineer c-page" data-practice="ai-evaluation" data-site-shell="true">
+<nav class="site-quick-nav" aria-label="ניווט מהיר"><a href="/?lang=he" class="site-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span data-en="Home" data-he="בית">בית</span></a><a href="#contact" class="site-contact-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-en="Contact us" data-he="צרו קשר">צרו קשר</span></a></nav>
+<a class="c-skip" href="#main">דילוג לתוכן הראשי</a>
+<header class="c-nav">
+  <div class="c-wrap c-nav__inner">
+    <a class="c-logo" href="/?lang=he">MLAIA</a>
+    <button class="p-menu c-menu" type="button" aria-expanded="false" aria-controls="practice-nav">תפריט</button>
+    <nav class="p-nav-links c-nav-links" id="practice-nav" aria-label="ניווט ראשי">
+      <a href="/he/audio-ai/">אודיו ואקוסטיקה</a>
+      <a href="/he/medical-ai/">AI רפואי</a>
+      <a href="/he/predictive-intelligence/">חיזוי וניתוח סיבתי</a>
+      <a href="/he/ai-adoption/">הטמעת AI</a>
+      <a href="/blog.html">תובנות</a>
+      <a href="/ai-evaluation/" hreflang="en" lang="en">English</a>
+      <a class="c-btn" href="#contact">לשיחת היכרות</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="c-hero" aria-labelledby="hero-title">
+  <div class="c-wrap c-hero__copy">
+    <nav class="c-crumb" aria-label="פירורי לחם"><a href="/?lang=he">MLAIA</a> / <span>בדיקת AI</span></nav>
+    <p class="c-kicker">בדיקת AI</p>
+    <h1 class="c-display" id="hero-title">בודקים את ה-AI לפני שהוא עולה, <span class="c-accent">וממשיכים לבדוק אחרי.</span></h1>
+    <div class="c-hero__row">
+      <div class="e-intro">
+        <p class="e-audience">לסמנכ״לי מערכות מידע, למנהלי מוצר ולמובילי דאטה, כשעוזר, סוכן או מודל עומד לעלות לאוויר או כבר באוויר.</p>
+        <p>MLAIA בונה בדיקה ל-AI שלכם על המקרים שלכם: סט בדיקה עם תשובות ידועות, התהליך הקיים כקו בסיס, והטעויות שבאמת חשובות לעסק. בעזרתה בוחרים בין מודלים ופרומפטים לפני ההשקה, ועוקבים אחרי האיכות אחריה.</p>
+      </div>
+      <div class="c-btns">
+        <a href="#contact" class="c-btn" data-book>לתיאום שיחה של 20 דקות <span aria-hidden="true">↖</span></a>
+        <a href="https://wa.me/972524846282" class="c-btn c-btn--ghost" target="_blank" rel="noopener" data-book>לדבר בווטסאפ</a>
+      </div>
+    </div>
+    <h2 class="c-specs-title">הבדיקה, בקצרה</h2>
+    <dl class="c-specs"><div><dt>מה בודקים</dt><dd>עוזרים, סוכנים ומודלים לחיזוי</dd></div><div><dt>על מה</dt><dd>מקרים אמיתיים מהארגון, עם תשובות שסוכמו מראש</dd></div><div><dt>מתי</dt><dd>לפני ההשקה, לפני כל שינוי, ובשוטף אחריה</dd></div></dl>
+  </div>
+</section>
+
+<section class="c-sec" id="familiar" aria-labelledby="familiar-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">01</span> נשמע מוכר?</p>
+      <h2 class="c-h2" id="familiar-title">עבד בהדגמה. ומה עכשיו?</h2>
+    </div>
+    <div class="c-cells c-cells--4"><article class="c-cell"><span class="c-cell__num">01</span><h3>ההדגמה נראתה מצוין</h3><p>הוא ענה טוב על עשר השאלות שניסיתם. אף אחד לא יודע איך הוא מתמודד עם אלף השאלות הבאות.</p></article><article class="c-cell"><span class="c-cell__num">02</span><h3>יצא מודל חדש</h3><p>אולי כדאי לעבור, ואולי לא. בלי סט בדיקה קבוע, ההחלטה נשענת על התרשמות.</p></article><article class="c-cell"><span class="c-cell__num">03</span><h3>תיקון אחד שבר משהו אחר</h3><p>שינוי בפרומפט פתר תלונה אחת והחמיר תשובות אחרות, וגיליתם את זה מהמשתמשים.</p></article><article class="c-cell"><span class="c-cell__num">04</span><h3>הדיוק בחודש השישי</h3><p>ביום ההשקה המודל היה בסדר. הנתונים והשימוש השתנו, ואף אחד לא מדד.</p></article></div>
+  </div>
+</section>
+
+<section class="c-sec c-sec--alt" id="what-we-test" aria-labelledby="test-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">02</span> מה בודקים</p>
+      <h2 class="c-h2" id="test-title">בדיקה שנבנית על הארגון שלכם.</h2>
+      <p class="c-lead">לא מבחן כללי מהאינטרנט, אלא בדיקה על המקרים, הנתונים והטעויות שחשובים אצלכם.</p>
+    </div>
+    <div class="c-cells c-cells--4">
+      <article class="c-cell"><span class="c-cell__num">01</span><h3>סט בדיקה מהמקרים שלכם</h3><p>שאלות, מסמכים או רשומות אמיתיים מהארגון, עם תשובות שסוכמו עם המומחים שלכם לפני שה-AI רואה אותם.</p></article>
+      <article class="c-cell"><span class="c-cell__num">02</span><h3>קו בסיס שצריך לעבור</h3><p>מה התהליך הקיים משיג על אותם מקרים, כדי שה-AI יימדד מול משהו אמיתי ולא מול אפס.</p></article>
+      <article class="c-cell"><span class="c-cell__num">03</span><h3>הטעויות שחשובות</h3><p>לא מספר דיוק אחד. מפרידים בין טעויות שהעסק יכול לחיות איתן לבין טעויות שאסור שיקרו, ומודדים כל אחת לחוד.</p></article>
+      <article class="c-cell"><span class="c-cell__num">04</span><h3>השוואת מודלים ופרומפטים</h3><p>מודלים, פרומפטים והגדרות אחזור רצים על אותו סט, וכך בוחרים לפי תוצאות, כולל עלות וזמן תגובה.</p></article>
+      <article class="c-cell"><span class="c-cell__num">05</span><h3>עוזרים וסוכנים</h3><p>בתשובות: נכונות מול המקור, ציון המקור, וסירוב כשהתשובה לא נמצאת במסמכים. בסוכנים: האם נבחר הכלי הנכון, ומתי נשאל אדם.</p><p class="c-links"><a class="c-link" href="https://ultrabot.ai/he/knowledge-assistant/" target="_blank" rel="noopener">עוזרי ידע ב-Ultrabot <span aria-hidden="true">↖</span></a></p></article>
+      <article class="c-cell"><span class="c-cell__num">06</span><h3>מודלים לחיזוי ומודלים קליניים</h3><p>כיול, תוצאות לפי תת-קבוצות, ההשפעה של סף ההחלטה, ותיקוף על נתונים שהמודל לא ראה.</p><p class="c-links"><a class="c-link" href="/he/medical-ai/">AI רפואי ←</a></p></article>
+      <article class="c-cell"><span class="c-cell__num">07</span><h3>ניטור אחרי ההשקה</h3><p>אותן בדיקות על השימוש בפועל, עם התראה כשהאיכות או הנתונים זזים, ובדיקה חוזרת לפני כל שינוי שעולה.</p></article>
+      <article class="c-cell e-cta"><h3>רוצים לדעת איפה אתם עומדים?</h3><p>בשיחה של 20 דקות נבין מה כבר נבדק אצלכם, ומה היינו בודקים קודם.</p><a class="c-link" href="#contact" data-book>לתיאום שיחה ←</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec" id="lab" aria-labelledby="lab-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">03</span> לראות את זה בעבודה</p>
+      <h2 class="c-h2" id="lab-title">הדגמות חיות של בדיקה.</h2>
+      <p class="c-lead">במעבדת ה-AI הרפואי יש הדגמות אינטראקטיביות של בעיות שבדיקה טובה תופסת. הנתונים בהן סינתטיים, והן אינן פרויקטים של לקוחות.</p>
+    </div>
+    <div class="c-cells"><article class="c-cell"><h3>ניטור סחיפה של מודל</h3><p>מודל שמאבד דיוק לאט, בלי שאף אחד מסתכל.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/model-drift-monitoring/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article><article class="c-cell"><h3>כיול וסף החלטה</h3><p>מה משתנה כשמזיזים את הסף, ולמה הסתברות לא מכוילת מטעה.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/calibration-threshold/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article><article class="c-cell"><h3>ביצועים לפי תת-קבוצות</h3><p>ממוצע טוב שמסתיר קבוצה שבה המודל נכשל.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/subgroup-performance/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article><article class="c-cell"><h3>גודל סט הבדיקה</h3><p>כמה מקרים צריך כדי שתוצאה תהיה אמינה.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/validation-sample-size/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article><article class="c-cell"><h3>דליפה בין אימון לבדיקה</h3><p>אותו אדם באימון ובבדיקה, ותוצאה שנראית טובה מדי.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/patient-leakage/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article><article class="c-cell"><h3>עומס התראות</h3><p>כמה התראות שווא אנשים מוכנים לסבול, ומה זה עושה לתועלת.</p><p class="c-links"><a class="c-link" href="/medical-ai/lab/alert-burden/">לפתוח את ההדגמה <span class="he-en">(באנגלית)</span> ←</a></p></article></div>
+  </div>
+</section>
+
+<section class="c-sec c-sec--alt" id="how" aria-labelledby="how-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">04</span> איך זה עובד</p>
+      <h2 class="c-h2" id="how-title">ארבעה שלבים, מההגדרה ועד הניטור.</h2>
+    </div>
+    <div class="c-steps e-steps"><article class="c-step"><span class="c-step__num" aria-hidden="true">01</span><h3>מסכמים על המקרים והרף</h3><p>עם הבעלים של התהליך: אילו מקרים נכנסים, אילו טעויות אסורות, ואיזו תוצאה מספיקה כדי לעלות.</p></article><article class="c-step"><span class="c-step__num" aria-hidden="true">02</span><h3>בונים את הסט</h3><p>אוספים מקרים ומתייגים אותם עם המומחים שלכם, ושומרים את הסט מחוץ לכל כוונון.</p></article><article class="c-step"><span class="c-step__num" aria-hidden="true">03</span><h3>בודקים ומשווים</h3><p>מריצים את התהליך הקיים ואת האפשרויות השונות על הסט, ומדווחים תוצאות עם טווח אי-ודאות.</p></article><article class="c-step"><span class="c-step__num" aria-hidden="true">04</span><h3>מנטרים</h3><p>מריצים את אותן בדיקות על השימוש בפועל ולפני כל שינוי, ומתריעים כשמשהו זז.</p></article></div>
+    <p class="c-links"><a class="c-link" href="/he/ai-engineer/#roles">בדיקת AI היא אחד התפקידים שאנחנו ממלאים ←</a></p>
+  </div>
+</section>
+
+<section class="c-sec" id="faq" aria-labelledby="faq-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">05</span> שאלות נפוצות</p>
+      <h2 class="c-h2" id="faq-title">תשובות ישירות.</h2>
+    </div>
+    <div class="c-faq">
+      <details><summary>כבר בדקנו אותו. למה צריך עוד?</summary><p>רוב הבדיקות לפני השקה הן כמה עשרות דוגמאות שנבחרו ביד. סט שנבנה מראש ממקרים אמיתיים, עם קו בסיס, מראה איך ה-AI מתמודד עם המקרים שלא חשבתם עליהם, ונותן מספר לעקוב אחריו אחרי ההשקה.</p></details>
+      <details><summary>אפשר לתת ל-AI אחר לבדוק את התשובות?</summary><p>לפעמים. בדיקה אוטומטית שימושית כשיש הרבה תשובות, אבל צריך לאמת אותה מול בדיקה של מומחים על מדגם לפני שסומכים עליה. אנחנו משתמשים בשתיהן ומראים איפה הן לא מסכימות.</p></details>
+      <details><summary>אתם בודקים גם AI שמישהו אחר בנה?</summary><p>כן. אפשר לבדוק עוזר, סוכן או מודל של ספק אחר, כל עוד אפשר להריץ אותו על סט הבדיקה.</p></details>
+      <details><summary>הנתונים יוצאים מהארגון?</summary><p>לא חייבים. אפשר לבנות ולהריץ את הבדיקה בענן של הארגון או בשרתים שלו (on-prem), ולעבוד רק עם כלים ומודלים שאושרו אצלכם.</p></details>
+      <details><summary>מה נשאר אצלנו בסוף?</summary><p>סט הבדיקה, כללי הניקוד, דוח שמשווה את האפשרויות לקו הבסיס, והגדרות הניטור. כולם שלכם.</p></details>
+      
+    </div>
+  </div>
+</section>
+
+<section class="c-contact" id="contact" aria-labelledby="contact-title">
+  <div class="c-wrap c-contact__grid">
+    <div class="c-contact__copy">
+      <p class="c-kicker">בדיקת AI</p>
+      <h2 class="c-h2" id="contact-title">לשיחה של 20 דקות על בדיקת ה-AI שלכם.</h2>
+      <p>ספרו לנו מה אתם רוצים לבדוק: עוזר, סוכן או מודל, ומה כבר נבדק. נחזור אליכם לתיאום שיחה.</p>
+      <p>נא לא לצרף מסמכים חסויים, פרטי התחברות או מידע אישי על עובדים או לקוחות.</p>
+      <p class="c-mono"><a href="mailto:yochai@mlaia.com" class="ltr">yochai@mlaia.com</a><br>ווטסאפ: <a href="https://wa.me/972524846282" target="_blank" rel="noopener" class="ltr" data-book>+972 52 484 6282</a></p>
+    </div>
+    <form class="p-form c-form" action="https://formspree.io/f/mvzdggyq" method="POST">
+      <input type="hidden" name="practice" value="ai-evaluation">
+      <input type="hidden" name="lang" value="he">
+      <div class="c-form__row">
+        <label>שם<input name="name" autocomplete="name" required></label>
+        <label>חברה<input name="company" autocomplete="organization"></label>
+      </div>
+      <label>אימייל בעבודה<input type="email" name="email" autocomplete="email" required></label>
+      <label>מה אתם רוצים לבדוק<textarea name="message" required></textarea></label>
+      <p>הפנייה שלכם מטופלת בהתאם ל<a href="/privacy.html">מדיניות הפרטיות</a> שלנו <span class="he-en">(באנגלית)</span>.</p>
+      <button type="submit" class="c-btn">לתיאום שיחה ←</button>
+      <p class="p-form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="c-footer">
+  <div class="c-wrap">
+    <div>© 2026 MLAIA Data Science · ישראל · עובדים עם לקוחות בכל העולם</div>
+    <nav aria-label="כותרת תחתונה">
+      <a href="/?lang=he#about">אודות MLAIA</a>
+      <a href="/privacy.html">פרטיות</a>
+      <a href="/accessibility.html">נגישות</a>
+      <a href="/terms.html">תנאי שימוש</a>
+      <button type="button" class="p-cookie-settings">העדפות עוגיות</button>
+    </nav>
+  </div>
+</footer>
+<div class="p-consent c-consent" hidden role="dialog" aria-label="העדפות עוגיות">
+  <p>אנליטיקה אופציונלית עוזרת לנו להבין כיצד משתמשים באתר. אפשר לסרב לאנליטיקה ועדיין להשתמש בכל תכונות האתר. <a href="/privacy.html">מדיניות הפרטיות</a></p>
+  <div class="c-btns">
+    <button class="c-btn" type="button" data-consent="yes">אישור אנליטיקה</button>
+    <button class="c-btn c-btn--ghost" type="button" data-consent="no">סירוב</button>
+  </div>
+</div>
+<script>
+/* practice.js writes English form-status messages; show them in Hebrew on this page. */
+(()=>{const s=document.querySelector('.p-form-status');if(!s)return;const he={'Preview only — nothing was sent.':'תצוגה מקדימה בלבד, שום דבר לא נשלח.','Sending your inquiry…':'הפנייה נשלחת…','Thank you. Your inquiry was sent to MLAIA.':'תודה. הפנייה שלכם נשלחה ל-MLAIA.','Your inquiry could not be sent. Please try again or email yochai@mlaia.com.':'לא הצלחנו לשלוח את הפנייה. נסו שוב או כתבו ל-yochai@mlaia.com.'};new MutationObserver(()=>{const t=he[s.textContent];if(t)s.textContent=t;}).observe(s,{childList:true,characterData:true,subtree:true});})();
+</script>
+</body>
+</html>

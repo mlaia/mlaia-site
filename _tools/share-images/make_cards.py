@@ -231,6 +231,18 @@ CARDS["og/ai-engineer-he.png"] = side_he("מהנדס AI לארגון", "מהנד
                                          rows(["מיפוי ותעדוף מקרי שימוש", "פיילוט שמגיע לייצור", "RAG, עוזרים וסוכנים",
                                                "חיזוי ומודלים על הנתונים", "מדיניות שימוש ואבטחה", "הדרכה והעברת ידע"]))
 
+# AI evaluation: English card, and a Hebrew (RTL) card for /he/ai-evaluation/.
+CARDS["og/ai-evaluation.png"] = side("AI Evaluation", "Test your AI before<br>it goes live.",
+                                     "And keep testing after: a test set from your own cases, a baseline, monitoring.",
+                                     "mlaia.com/ai-evaluation",
+                                     rows(["A test set from your own cases", "A baseline to beat", "The errors that matter",
+                                           "Comparing models and prompts", "Assistants, agents and models", "Monitoring after launch"]))
+CARDS["og/ai-evaluation-he.png"] = side_he("בדיקת AI", "בודקים את ה-AI<br>לפני שהוא עולה.",
+                                           "וממשיכים לבדוק אחרי:<br>סט בדיקה, קו בסיס וניטור.",
+                                           "mlaia.com/he/ai-evaluation",
+                                           rows(["סט בדיקה מהמקרים שלכם", "קו בסיס שצריך לעבור", "הטעויות שחשובות",
+                                                 "השוואת מודלים ופרומפטים", "עוזרים, סוכנים ומודלים", "ניטור אחרי ההשקה"]))
+
 def render(name, page):
     out = os.path.join(ROOT, "assets", name)
     os.makedirs(os.path.dirname(out), exist_ok=True)
