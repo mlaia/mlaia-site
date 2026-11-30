@@ -68,10 +68,19 @@ T = {
          ("פיילוט שלא הגיע לייצור","ההדגמה עבדה, ואז נתקעה בהרשאות, בחיבור למערכות ובשאלה מי מתחזק אותה."),
          ("עובדים ב-ChatGPT בלי מדיניות","הכלים כבר בשימוש, ואין כללים ברורים מה מותר להכניס אליהם ומה אסור.")],
   fde_k="לתפקיד יש שם", fde_h="Forward Deployed Engineer, בלי לגייס.",
-  fde_lead="מה ש-Palantir, ‏OpenAI ו-Anthropic קוראות לו Forward Deployed Engineer ‏(FDE): מהנדס שיושב אצל הלקוח ומוביל את ה-AI מהרעיון ועד לאופן שבו אנשים באמת עובדים. בישראל, STKI הצביעה על התפקיד הזה בתחזית שלה למנהלי IT לשנת 2026. זה התפקיד שמהנדס AI של MLAIA ממלא אצלכם.",
-  fdes=[("בתוך העסק","עובד עם הצוותים שלכם, לומד איך העבודה נעשית בפועל, ומתרגם בין הצד העסקי לצד ההנדסי."),
-        ("התהליך, לא רק המשימה","מחליט איתכם אילו שלבים נשארים אצל אנשים ובאילו סוכן או מודל נכנסים לפעולה, במקום לאטמט משימות בודדות."),
-        ("נמדד לפי אימוץ","אחראי לתוצאה מהמיפוי ועד הייצור. הצלחה היא שאנשים משתמשים בזה ושמדד עסקי משתנה, לא שהדמו עובד.")],
+  fde_lead="מה ש-Palantir, ‏OpenAI ו-Anthropic קוראות לו Forward Deployed Engineer ‏(FDE): מהנדס שיושב אצל הלקוח ומוביל את ה-AI מהרעיון ועד לאופן שבו אנשים באמת עובדים. בישראל, STKI הצביעה על התפקיד הזה בתחזית שלה למנהלי IT לשנת 2026. זה התפקיד שמהנדס AI של MLAIA ממלא אצלכם. ושלנו מגיע עם ארבעה דברים:",
+  fdes=[('מדענים מאחורי המהנדס', 'מאחורי המהנדס עומד צוות של מדעני AI. כשבעיה דורשת מודל שנבנה על הנתונים שלכם, ולא רק חיבור בין מערכות, המומחיות כבר בצוות.'),
+        ('מדידה לפני ייצור', 'לפני שמשהו עולה לאוויר, מסכמים על סט בדיקה מהמקרים שלכם ועל קו בסיס שצריך לעבור, וממשיכים לנטר אחרי ההשקה.'),
+        ("מעבר לצ'אט", 'חיזוי, אודיו ועיבוד אותות, ונתונים קליניים, לצד עוזרים וסוכנים.'),
+        ('רץ איפה שהנתונים נמצאים', 'מודלים פתוחים בענן שלכם או on-prem כשהנתונים לא יכולים לצאת, רק עם כלים שהארגון אישר.')],
+  roles_k='התפקידים שאנחנו ממלאים', roles_h='תפקידי AI חדשים, בלי תקנים חדשים.',
+  roles_lead='ארגונים מוסיפים תפקידים חדשים לעבודה עם סוכני AI, והתחזית של STKI למנהלי IT בישראל לשנת 2026 מונה כמה מהם. ארבעה הם כישורים ששותף יכול להביא לכל פרויקט. שניים צריכים להישאר בתוך הארגון.',
+  roles=[('Forward Deployed Engineer', 'מטמיע AI בתהליך עבודה אמיתי אחד בכל פעם, מהמיפוי ועד הייצור. זה מהנדס ה-AI של MLAIA.'),
+        ('מהנדס הערכת AI', 'מוכיח שה-AI עובד על המקרים שלכם: סט בדיקה וקו בסיס לפני ההשקה, השוואה בין מודלים ופרומפטים, וניטור אחרי העלייה לאוויר.'),
+        ('מהנדס הקשר (Context)', 'קובע מה ה-AI יודע ורואה: אחזור מתוך המסמכים שלכם בעברית ובאנגלית, לפי ההרשאות של כל משתמש, עם תשובות שמציינות את המקור.'),
+        ('מהנדס אבטחת AI', 'סוכנים מבוקרים: רשימה סגורה של כלים, אישור אנושי לפעולות רגישות ויומן ביקורת של מה שהסוכן עשה.'),
+        ('מהנדס תשתית AI', 'מריץ מודלים פתוחים on-prem או בענן שלכם כשהנתונים חייבים להישאר בפנים, בגודל שמתאים לעלות ולזמן התגובה.'),
+        ('בעלי הסוכן וממשל AI', 'אלה נשארים אצלכם: מישהו בארגון אחראי לתוצאה ומאשר את הסיכון. אנחנו עוזרים להגדיר את שני התפקידים ואת תהליך האישור.')],
   fde_link=("/wiki/forward-deployed-engineer.html","מה זה Forward Deployed Engineer? (באנגלית) ←"),
   get_k="מה מקבלים", get_h="המשימות מהמודעה, מהיום הראשון.",
   get_lead="אלה המשימות שמופיעות במודעות דרושים לתפקידי AI בארגונים. כך מהנדס של MLAIA מכסה אותן.",
@@ -129,10 +138,19 @@ T = {
          ("A pilot that never reached production","The demo worked, then it stalled on permissions, integration and the question of who maintains it."),
          ("Staff on ChatGPT without a policy","The tools are already in use, and there are no clear rules on what may go into them.")],
   fde_k="The role has a name", fde_h="A Forward Deployed Engineer, without the hire.",
-  fde_lead="Palantir coined the term, and OpenAI and Anthropic now build whole teams of them: a Forward Deployed Engineer (FDE) works inside the customer's organisation and carries AI from the idea to the way people actually work. In Israel, STKI singled out the role in its 2026 outlook for IT leaders. It is the role an MLAIA AI engineer fills for you.",
-  fdes=[("Inside the business","Works with your teams, learns how the work is really done, and translates between the business side and engineering."),
-        ("The workflow, not just the task","Decides with you which steps stay with people and where an agent or model takes over, instead of automating isolated tasks."),
-        ("Measured on adoption","Owns the result from mapping to production. Success means people use it and a business number moves, not that a demo works.")],
+  fde_lead="Palantir coined the term, and OpenAI and Anthropic now build whole teams of them: a Forward Deployed Engineer (FDE) works inside the customer's organisation and carries AI from the idea to the way people actually work. In Israel, STKI singled out the role in its 2026 outlook for IT leaders. It is the role an MLAIA AI engineer fills for you. Ours comes with four things:",
+  fdes=[('Scientists behind the engineer', 'Behind the engineer is a team of AI scientists. When a problem needs a model built on your data, not only an integration, the expertise is already on the team.'),
+        ('Measured before production', 'Before anything goes live we agree on a test set from your own cases and a baseline to beat, and we keep monitoring after launch.'),
+        ('Beyond chat', 'Forecasting, audio and signal processing, and clinical data, alongside assistants and agents.'),
+        ('Runs where your data is', 'Open models in your own cloud or on-prem when data cannot leave, using only tools your organisation approved.')],
+  roles_k='The roles we fill', roles_h='New AI roles, without new headcount.',
+  roles_lead="Organisations are adding new roles to work with AI agents, and STKI's 2026 outlook for Israeli IT leaders lists several of them. Four are skills a partner can bring to each project. Two should stay inside your organisation.",
+  roles=[('Forward Deployed Engineer', 'Builds AI into one real workflow at a time, from mapping to production. That is the MLAIA AI engineer.'),
+        ('AI evaluation engineer', 'Proves the AI works on your own cases: a test set and a baseline before launch, comparisons between models and prompts, and monitoring after release.'),
+        ('Context engineer', "Decides what the AI knows and sees: retrieval over your documents in Hebrew and English, within each user's permissions, with answers that cite their source."),
+        ('AI security engineer', 'Controlled agents: a closed list of tools, human approval for sensitive actions and an audit log of what the agent did.'),
+        ('AI infrastructure engineer', 'Runs open models on-prem or in your own cloud when data must stay inside, sized for cost and response time.'),
+        ('Agent owner and AI governance', 'These stay with you: someone in the organisation owns the outcome and signs off on risk. We help define both roles and the approval process.')],
   fde_link=("/wiki/forward-deployed-engineer.html","What is a Forward Deployed Engineer? →"),
   get_k="What you get", get_h="The duties from the job ad, from day one.",
   get_lead="These are the duties listed in job ads for AI roles in organisations. This is how an MLAIA engineer covers them.",
@@ -225,6 +243,7 @@ def build(lang):
     arrow_in = "←" if he else "→"
     specs = "".join(f"<div><dt>{esc(a)}</dt><dd>{esc(b)}</dd></div>" for a, b in t["specs"])
     pains = "".join(f'<article class="c-cell"><span class="c-cell__num">{i:02d}</span><h3>{esc(h)}</h3><p>{esc(p)}</p></article>' for i, (h, p) in enumerate(t["pains"], 1))
+    roles = "".join(f'<article class="c-cell"><h3>{esc(h)}</h3><p>{esc(p)}</p></article>' for h, p in t["roles"])
     fdes = "".join(f'<article class="c-cell"><h3>{esc(h)}</h3><p>{esc(p)}</p></article>' for h, p in t["fdes"])
     gets = ""
     for i, (h, p, links) in enumerate(t["gets"], 1):
@@ -278,15 +297,26 @@ def build(lang):
       <h2 class="c-h2" id="fde-title">{esc(t['fde_h'])}</h2>
       <p class="c-lead">{esc(t['fde_lead'])}</p>
     </div>
-    <div class="c-cells">{fdes}</div>
+    <div class="c-cells c-cells--4">{fdes}</div>
     <p class="c-links"><a class="c-link" href="{t['fde_link'][0]}">{esc(t['fde_link'][1])}</a></p>
   </div>
 </section>
 
-<section class="c-sec" id="what-you-get" aria-labelledby="get-title">
+<section class="c-sec" id="roles" aria-labelledby="roles-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">03</span> {esc(t['get_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">03</span> {esc(t['roles_k'])}</p>
+      <h2 class="c-h2" id="roles-title">{esc(t['roles_h'])}</h2>
+      <p class="c-lead">{esc(t['roles_lead'])}</p>
+    </div>
+    <div class="c-cells">{roles}</div>
+  </div>
+</section>
+
+<section class="c-sec c-sec--alt" id="what-you-get" aria-labelledby="get-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">04</span> {esc(t['get_k'])}</p>
       <h2 class="c-h2" id="get-title">{esc(t['get_h'])}</h2>
       <p class="c-lead">{esc(t['get_lead'])}</p>
     </div>
@@ -296,10 +326,10 @@ def build(lang):
   </div>
 </section>
 
-<section class="c-sec c-sec--alt" id="compare" aria-labelledby="compare-title">
+<section class="c-sec" id="compare" aria-labelledby="compare-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">04</span> {esc(t['cmp_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">05</span> {esc(t['cmp_k'])}</p>
       <h2 class="c-h2" id="compare-title">{esc(t['cmp_h'])}</h2>
     </div>
     <div class="e-table-wrap">
@@ -313,20 +343,20 @@ def build(lang):
   </div>
 </section>
 
-<section class="c-sec" id="how" aria-labelledby="how-title">
+<section class="c-sec c-sec--alt" id="how" aria-labelledby="how-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">05</span> {esc(t['how_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">06</span> {esc(t['how_k'])}</p>
       <h2 class="c-h2" id="how-title">{esc(t['how_h'])}</h2>
     </div>
     <div class="c-steps e-steps">{steps}</div>
   </div>
 </section>
 
-<section class="c-sec c-sec--alt" id="faq" aria-labelledby="faq-title">
+<section class="c-sec" id="faq" aria-labelledby="faq-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">06</span> {esc(t['faq_k'])}</p>
+      <p class="c-kicker"><span class="c-idx">07</span> {esc(t['faq_k'])}</p>
       <h2 class="c-h2" id="faq-title">{esc(t['faq_h'])}</h2>
     </div>
     <div class="c-faq">
