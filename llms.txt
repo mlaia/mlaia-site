@@ -97,6 +97,8 @@ Helping organisations put AI to work: mapping where AI pays off, choosing tools,
 - [הטמעת AI בארגון](https://www.mlaia.com/he/ai-adoption/) — the AI adoption page in Hebrew (the main version)
 - [AI Engineer for Your Organisation](https://www.mlaia.com/ai-engineer/) — an MLAIA AI engineer embedded in the organisation, backed by a team of AI scientists: use-case mapping, pilots that reach production, RAG and agents on your systems, forecasting, an Amendment 13 usage policy and staff training; the Forward Deployed Engineer model, without a hire
 - [מהנדס AI לארגון](https://www.mlaia.com/he/ai-engineer/) — the AI engineer page in Hebrew (the main version)
+- [AI Evaluation: Test Sets, Baselines and Monitoring](https://www.mlaia.com/ai-evaluation/) — evaluating an AI system on the organisation's own cases before and after launch: a test set with known answers, a baseline to beat, and monitoring in production
+- [בדיקת AI לפני ואחרי ההשקה](https://www.mlaia.com/he/ai-evaluation/) — the AI evaluation page in Hebrew (the main version)
 
 ## Related Sites
 
