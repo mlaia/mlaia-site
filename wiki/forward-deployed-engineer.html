@@ -6,18 +6,18 @@
 <script src="/assets/ga-consent.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA</title>
-<meta name="description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what an FDE does, and how it differs from consultants and in-house AI hires.">
+<meta name="description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams.">
 <link rel="canonical" href="https://www.mlaia.com/wiki/forward-deployed-engineer.html">
 <meta name="robots" content="index, follow">
 <meta name="keywords" content="forward deployed engineer, FDE, AI engineer, AI adoption, enterprise AI, AI pilot to production, embedded engineer">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MLAIA">
 <meta property="og:title" content="What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA">
-<meta property="og:description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what an FDE does, and how it differs from consultants and in-house AI hires.">
+<meta property="og:description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams.">
 <meta property="og:url" content="https://www.mlaia.com/wiki/forward-deployed-engineer.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="What Is a Forward Deployed Engineer (FDE)? — Applied AI Wiki | MLAIA">
-<meta name="twitter:description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what an FDE does, and how it differs from consultants and in-house AI hires.">
+<meta name="twitter:description" content="What a Forward Deployed Engineer (FDE) is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=Martian+Mono:wdth,wght@87.5,300..600&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@
     {
       "@type": "TechArticle",
       "headline": "What Is a Forward Deployed Engineer (FDE)?",
-      "description": "What a Forward Deployed Engineer (FDE) is, where the role came from, what an FDE does, and how it differs from consultants and in-house AI hires.",
+      "description": "What a Forward Deployed Engineer (FDE) is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams.",
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
       "author": {
@@ -134,51 +134,55 @@
 
     <article class="post-content">
 
-      <p>A <strong>Forward Deployed Engineer (FDE)</strong> is a software or AI engineer who works inside a customer's organisation, next to the people who will use what is built, and is responsible for taking a technology from a promising demonstration to everyday use. The role combines three things that are usually split between different people: understanding the business problem, building and integrating the solution, and seeing it adopted in production.</p>
+      <p>A <strong>Forward Deployed Engineer (FDE)</strong> is an engineer placed with a customer, rather than with a product team, to put a technology to work on that customer's own data, systems and processes. Product engineers build something general that many customers can use. The FDE works on the particular case: adapting it, connecting it and staying until it runs as part of the organisation.</p>
 
       <h2>Where the term comes from</h2>
       <p>The title was popularised by <strong>Palantir</strong>, which placed engineers on site with government and commercial customers. Those engineers adapted the company's platform to each customer's data, systems and workflows, while a separate product team built the shared core. Lessons from the field fed back into the product.</p>
       <p>With generative AI the model spread. Foundation-model companies, including <strong>OpenAI</strong> and <strong>Anthropic</strong>, built forward-deployed teams to help enterprise customers turn general-purpose models into working systems. In Israel, the research firm STKI highlighted the role in its 2026 outlook for IT leaders (STKI, 2026).</p>
 
-      <h2>Why enterprise AI needs the role</h2>
-      <p>For most organisations the hard part of AI is no longer access to a capable model. It is everything around it: connecting to internal data and systems under the right permissions, deciding what the AI should and should not do, evaluating quality on real cases, assigning an owner, and changing how people work. Pilots often stall at exactly this point. The demonstration works, and then the project stops on integration, security review or the question of who maintains it. An FDE exists to close that gap.</p>
+      <h2>Why the role is growing now</h2>
+      <p>Generative AI made prototypes cheap. A working demonstration over a handful of documents can be built in days. Turning that prototype into a dependable system did not get cheaper at the same rate: it still needs access to the right data under the right permissions, a way to tell good answers from bad ones, security review, someone to run it, and people willing to change how they work. That remaining work is specific to each organisation, which is why it is done on site rather than in a vendor's product team.</p>
 
-      <h2>What a Forward Deployed Engineer does</h2>
-      <ul>
-        <li><strong>Learns the work as it is really done.</strong> Sits with the teams, follows the process end to end, and finds where time, errors or delays actually occur.</li>
-        <li><strong>Redesigns the workflow, not a single task.</strong> Decides, with the business owner, which steps stay with people because they need judgement or accountability, and which steps an agent or model can take on.</li>
-        <li><strong>Builds and integrates.</strong> Connects to the organisation's data and systems, builds the assistants, agents or models, and sets up evaluation on representative cases.</li>
-        <li><strong>Takes it to production.</strong> Handles permissions, monitoring, cost, security review and a named owner, so the system keeps working after the project ends.</li>
-        <li><strong>Drives adoption.</strong> Trains users, collects feedback, and iterates until the tool is part of the daily routine.</li>
-      </ul>
+      <h2>Questions to settle before engaging an FDE</h2>
+      <p>Whether the engineer comes from a model vendor, a services firm or a specialist partner, an engagement goes better when the organisation can answer these questions early.</p>
 
-      <h2>How it differs from related roles</h2>
-      <ul>
-        <li><strong>Management consultant.</strong> Recommends what to do and usually hands implementation to someone else. An FDE builds what is recommended and stays accountable for it running.</li>
-        <li><strong>Solutions or sales engineer.</strong> Works mainly before a sale, on demonstrations and technical fit. An FDE works after the decision, on delivery and adoption.</li>
-        <li><strong>Contract developer.</strong> Builds to a specification. An FDE helps write the specification and owns the outcome, not only the code.</li>
-        <li><strong>In-house AI engineer.</strong> Has deep knowledge of one organisation. An FDE brings patterns from many deployments, but has to hand knowledge over so the organisation is not dependent on them.</li>
-      </ul>
+      <h3>Which workflow, and who owns it?</h3>
+      <p>Start from one named process and the manager accountable for it, not from a technology. A short list of candidate processes, ranked by value and by risk, keeps the work focused when other requests arrive.</p>
 
-      <h2>How success is measured</h2>
-      <p>The useful measures are about use and value rather than output. Typical ones are: whether the intended users work with the system regularly; the share of the workflow it handles; a business metric agreed in advance, such as handling time, backlog or forecast error; time from first mapping to production; and whether the organisation can run and change the system without the FDE. A polished demonstration or a number of prototypes is not, on its own, a measure of success.</p>
+      <h3>What will the engineer need access to, and who approves it?</h3>
+      <p>Data access, service accounts and security approval often take longer than the build. Listing the systems involved and the people who sign off, in the first week, removes the most common delay.</p>
 
-      <h2>Common pitfalls</h2>
-      <ul>
-        <li><strong>No business owner.</strong> Without someone on the customer side who owns the process and the result, the work drifts back to a technical exercise.</li>
-        <li><strong>Dependency.</strong> If code, documentation and operating knowledge stay with the engineer, the organisation has rented a person rather than built a capability. Handover should be planned from the start.</li>
-        <li><strong>Scope creep.</strong> Embedded engineers are asked for everything. A ranked list of use cases, with success measures, keeps the work on what matters.</li>
-        <li><strong>Access delays.</strong> Data access and security approvals often take longer than building. They should start in the first week.</li>
-      </ul>
+      <h3>What will "working" mean, and how will it be checked?</h3>
+      <p>Agree in advance on a set of real cases with known answers, the current process's results on those cases as a baseline, and which kinds of error are acceptable. After launch, the same checks run on live traffic, because quality can drift as data and usage change.</p>
+
+      <h3>Which decisions stay with people?</h3>
+      <p>Some steps need human judgement, legal accountability or a signature. Sensitive actions can require approval, the tools an agent may call can be limited to a fixed list, and every action can be logged for review.</p>
+
+      <h3>Where will it run, and what will it cost to operate?</h3>
+      <p>Hosted models, models in the organisation's own cloud, and open models on-premises trade off data residency, latency and running cost differently. The choice also affects who can update the system later.</p>
+
+      <h3>What does the organisation keep at the end?</h3>
+      <p>Code, documentation, the evaluation cases and an operating guide should belong to the organisation, with internal staff able to change the system. Without that, the organisation depends on one outside person.</p>
+
+      <h2>How the role compares</h2>
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">Forward Deployed Engineer</th><th scope="col">Vendor product team</th><th scope="col">Internal AI team</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Works on</th><td>One customer's deployment</td><td>The shared product for all customers</td><td>The organisation's own systems</td></tr>
+          <tr><th scope="row">Knows best</th><td>Patterns seen across many deployments</td><td>The product's internals</td><td>The organisation's history and people</td></tr>
+          <tr><th scope="row">Typical risk</th><td>Leaves before knowledge is transferred</td><td>Too far from real use</td><td>Slow to build up rare skills</td></tr>
+        </tbody>
+      </table>
+      <p>Many organisations combine the three: an FDE from a partner or vendor for the first deployments, alongside an internal team that takes the work over.</p>
 
       <div class="takeaways">
         <h2>Key takeaways</h2>
         <ul>
-          <li>A Forward Deployed Engineer is embedded with the customer and owns AI from the business problem to everyday use in production.</li>
+          <li>A Forward Deployed Engineer works on one customer's deployment, while a product team works on what all customers share.</li>
           <li>The term comes from Palantir and is now used by AI companies such as OpenAI and Anthropic for teams that deploy models with enterprise customers.</li>
-          <li>The role exists because the hard part of enterprise AI is integration, governance and adoption, not access to a model.</li>
-          <li>Success is measured by use and business value, not by demos.</li>
-          <li>A good FDE engagement ends with a system the organisation can run on its own.</li>
+          <li>The role is growing because prototypes became cheap while dependable deployment did not.</li>
+          <li>Settle the owner, access, the definition of "working", the human decisions, the hosting and the handover early.</li>
+          <li>Plan for the organisation to keep the code, the evaluation cases and the ability to change the system.</li>
         </ul>
       </div>
 
