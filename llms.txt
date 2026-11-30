@@ -130,7 +130,7 @@ Neutral, encyclopedic reference articles on applied AI topics (Applied AI & Data
 - [The Ladder of Causality](https://www.mlaia.com/wiki/ladder-of-causality.html) — Pearl's three rungs (association, intervention, counterfactual): the question, notation, data needs and methods for each, with business and clinical examples
 - [Causal Inference in Healthcare and Medical AI](https://www.mlaia.com/wiki/causal-inference-healthcare.html) — Confounding by indication, immortal time bias, target trial emulation, propensity scores, why feature importance is not a treatment effect
 - [Uplift Modeling](https://www.mlaia.com/wiki/uplift-modeling.html) — The four customer types, two-model and S-, T-, X-learner approaches, Qini and uplift curves, the randomized holdout required, failure modes
-- [What Is a Forward Deployed Engineer (FDE)?](https://www.mlaia.com/wiki/forward-deployed-engineer.html) — Where the role came from, why AI companies and enterprises adopted it, what an FDE does, how it differs from consultants and in-house AI hires, how success is measured
+- [What Is a Forward Deployed Engineer (FDE)?](https://www.mlaia.com/wiki/forward-deployed-engineer.html) — What an FDE is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams
 
 ## Blog Posts & Technical Content
 
