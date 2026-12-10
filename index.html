@@ -107,6 +107,15 @@ a.hm-door:hover{background:var(--c-bg-2)}
 a.hm-door:hover strong,a.hm-door:hover .hm-door__go{color:var(--c-amber)}
 .hm-legend{border-top:1px solid var(--c-rule);border-bottom:0;padding:14px 16px}
 .hm-also{margin:22px 0 0}.hm-also--next{margin-top:10px}
+.hm-offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:36px;border:1px solid var(--c-rule)}
+.hm-offer{display:flex;flex-direction:column;gap:10px;min-width:0;padding:24px;color:inherit!important;text-decoration:none}
+.hm-offer+.hm-offer{border-inline-start:1px solid var(--c-rule)}
+.hm-offer strong{font:800 clamp(28px,2.5vw,40px)/1 var(--c-display);font-stretch:68%;color:var(--c-fg)}
+.hm-offer p{margin:0;flex:1;color:var(--c-text);font-size:var(--c-fs-small);line-height:1.6}
+a.hm-offer:hover strong,a.hm-offer:hover .hm-door__go{color:var(--c-amber)}
+.hm-hero-cta{margin-top:24px}
+@media (max-width:760px){.hm-offers{grid-template-columns:minmax(0,1fr)}.hm-offer+.hm-offer{border-inline-start:0;border-top:1px solid var(--c-rule)}.hm-offer{padding:18px 16px 20px}.hm-hero-cta .c-btn{flex:1 1 100%;justify-content:center}}
+.hm-contact .c-contact__grid{grid-template-columns:minmax(0,1fr)}
 .hm-contact-link{display:inline-block;margin-top:22px}
 @media (max-width:1000px){.hm-doors{grid-template-columns:1fr}.hm-door{border-inline-start:0;border-top:1px solid var(--c-rule)}.hm-door:first-child{border-top:0}
   .hm-door{display:grid;grid-template-columns:minmax(0,1fr)}.hm-screen{height:112px}}
@@ -181,10 +190,9 @@ html[lang="he"] .hm-t__tag{letter-spacing:0;font-size:12px}
 /* ---------- 03 customers ---------- */
 .hm-logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--c-rule);border-left:1px solid var(--c-rule)}
 .hm-logos li{border-right:1px solid var(--c-rule);border-bottom:1px solid var(--c-rule);padding:12px;background:var(--c-bg)}
-.hm-logos a{display:flex;align-items:center;justify-content:center;height:84px;padding:12px 14px;background:#f4f6fb;text-decoration:none}
-.hm-logos a:hover{background:#fff;box-shadow:inset 0 0 0 2px var(--c-amber)}
+.hm-logos .hm-logo{display:flex;align-items:center;justify-content:center;height:84px;padding:12px 14px;background:#f4f6fb;text-decoration:none}
 .hm-logos img{display:block;max-height:52px;max-width:100%;width:auto;height:auto;object-fit:contain}
-@media (max-width:640px){.hm-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.hm-logos a{height:72px}.hm-logos li{padding:8px}}
+@media (max-width:640px){.hm-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.hm-logos .hm-logo{height:72px}.hm-logos li{padding:8px}}
 /* Logo carousel: c-home.js adds .is-moving and a cloned set; without it the grid above stays. */
 .hm-marquee{direction:ltr}
 .hm-marquee.is-moving{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -588,11 +596,9 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
     <button class="c-menu hm-menu" type="button" aria-expanded="false" aria-controls="site-nav" data-en="Menu" data-he="תפריט">Menu</button>
     <nav aria-label="Main navigation">
       <ul class="hm-links" id="site-nav" role="list" aria-label="Site navigation links">
-        <li><a href="/audio-ai/" data-href-he="/he/audio-ai/" data-en="Audio" data-he="אודיו">Audio</a></li><li><a href="/medical-ai/" data-href-he="/he/medical-ai/" data-en="Medical" data-he="רפואה">Medical</a></li><li><a href="/predictive-intelligence/" data-href-he="/he/predictive-intelligence/" data-en="Prediction &amp; Causality" data-he="חיזוי וסיבתיות">Prediction &amp; Causality</a></li><li><a href="/ai-adoption/" data-href-he="/he/ai-adoption/" data-en="AI Adoption" data-he="הטמעת AI">AI Adoption</a></li>
+        <li><a href="/ai-adoption/" data-href-he="/he/ai-adoption/" data-en="AI Adoption" data-he="הטמעת AI">AI Adoption</a></li><li><a href="/ai-engineer/" data-href-he="/he/ai-engineer/" data-en="AI Engineer" data-he="מהנדס AI">AI Engineer</a></li><li><a href="#domains" data-en="Fields" data-he="תחומים">Fields</a></li>
         <li><a href="#about" data-en="About" data-he="אודות">About</a></li>
         <li><a href="blog.html" data-en="Blog" data-he="בלוג">Blog</a></li>
-        <li><a href="https://nextdemand.ai/" target="_blank" rel="noopener" data-en="NextDemand ↗" data-he="NextDemand ↗">NextDemand ↗</a></li>
-        <li><a href="https://ultrabot.ai/" target="_blank" rel="noopener" data-en="Ultrabot ↗" data-he="Ultrabot ↗">Ultrabot ↗</a></li>
         <li><a href="#contact" class="c-btn" data-en="Contact Us" data-he="צור קשר">Contact Us</a></li>
         <li><button class="hm-lang" id="lang-toggle" type="button" onclick="setLang(currentLang==='he'?'en':'he')" aria-label="Switch language to Hebrew" aria-live="polite">עברית</button></li>
       </ul>
@@ -607,10 +613,25 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
     <p class="c-kicker" data-en="MLAIA Data Science" data-he="MLAIA מדעני נתונים">MLAIA Data Science</p>
     <h1 class="c-display hm-h1" id="hero-h1">Applied AI scientists for <span class="c-accent">signals, clinical data and forecasting.</span></h1>
     <p class="hm-sub" data-en="Measured before it's deployed." data-he="כל מודל נמדד לפני שהוא עולה לאוויר.">Measured before it's deployed.</p>
+    <div class="hm-offers">
+      <a class="hm-offer" href="/ai-adoption/" data-href-he="/he/ai-adoption/">
+        <span class="hm-door__for" data-en="For management teams bringing AI into everyday work" data-he="להנהלות שמכניסות AI לעבודה היומיומית">For management teams bringing AI into everyday work</span>
+        <strong data-en="AI implementation in your organisation" data-he="הטמעת AI בארגון">AI implementation in your organisation</strong>
+        <p data-en="Mapping, tools, policy, training and a pilot, by engineers who also take it to production." data-he="מיפוי, כלים, מדיניות, הדרכה ופיילוט, על ידי מהנדסים שגם מעלים לייצור.">Mapping, tools, policy, training and a pilot, by engineers who also take it to production.</p>
+        <span class="hm-door__go" data-en="AI implementation →" data-he="להטמעת AI בארגון ←">AI implementation →</span>
+      </a>
+      <a class="hm-offer" href="/ai-engineer/" data-href-he="/he/ai-engineer/">
+        <span class="hm-door__for" data-en="For organisations looking for an AI person" data-he="לארגונים שמחפשים איש AI">For organisations looking for an AI person</span>
+        <strong data-en="An AI engineer, without hiring" data-he="מהנדס AI, בלי לגייס">An AI engineer, without hiring</strong>
+        <p data-en="An MLAIA AI engineer works inside your team, with a team of AI scientists behind them." data-he="מהנדס AI של MLAIA עובד בתוך הצוות שלכם, ומאחוריו צוות של מדעני AI.">An MLAIA AI engineer works inside your team, with a team of AI scientists behind them.</p>
+        <span class="hm-door__go" data-en="AI engineer →" data-he="למהנדס AI ←">AI engineer →</span>
+      </a>
+    </div>
+    <div class="c-btns hm-hero-cta"><a class="c-btn" href="https://wa.me/972524846282" target="_blank" rel="noopener" data-en="Message us on WhatsApp ↗" data-he="דברו איתנו בוואטסאפ ↖">Message us on WhatsApp ↗</a></div>
   </div>
 
   <div class="c-wrap hm-doors-wrap" id="domains">
-    <h2 class="hm-doors-q" data-en="Which challenge brings you here?" data-he="איזה אתגר הביא אתכם אלינו?">Which challenge brings you here?</h2>
+    <h2 class="hm-doors-q" data-en="Or bring us a hard data problem in one of three fields." data-he="או הביאו לנו בעיית נתונים קשה באחד משלושה תחומים.">Or bring us a hard data problem in one of three fields.</h2>
     <div class="hm-panel" data-hm-scope>
       <div class="hm-controls">
         <p class="hm-controls__title" data-en="Three fields, one method &lt;span&gt;· synthetic signals, illustrative&lt;/span&gt;" data-he="שלושה תחומים, שיטה אחת &lt;span&gt;· אותות סינתטיים, להמחשה&lt;/span&gt;">Three fields, one method <span>· synthetic signals, illustrative</span></p>
@@ -655,9 +676,7 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
       </div>
       <p class="c-legend hm-legend" id="hm-legend" data-en="&lt;b&gt;Illustrative, synthetic signals, not client data.&lt;/b&gt; &lt;b class=&quot;c-amber&quot;&gt;Cyan&lt;/b&gt; is the raw measurement, &lt;b class=&quot;c-blue&quot;&gt;blue&lt;/b&gt; is the model output: a filtered tone, detected heartbeats, and a weekly forecast with its 80% band. Drag the slider to add noise to all three. Choose a channel to open that practice." data-he="&lt;b&gt;אותות סינתטיים להמחשה, לא נתוני לקוחות.&lt;/b&gt; &lt;b class=&quot;c-amber&quot;&gt;תכלת&lt;/b&gt; הוא המדידה הגולמית, &lt;b class=&quot;c-blue&quot;&gt;כחול&lt;/b&gt; הוא הפלט של המודל: צליל מסונן, פעימות לב שזוהו ותחזית שבועית עם טווח של 80%. גררו את המחוון כדי להוסיף רעש לשלושתם. בחרו ערוץ כדי לעבור לתחום."><b>Illustrative, synthetic signals, not client data.</b> <b class="c-amber">Cyan</b> is the raw measurement, <b class="c-blue">blue</b> is the model output: a filtered tone, detected heartbeats, and a weekly forecast with its 80% band. Drag the slider to add noise to all three. Choose a channel to open that practice.</p>
     </div>
-    <p class="hm-also"><a class="c-link" href="/ai-adoption/" data-href-he="/he/ai-adoption/" data-en="Rolling out AI tools across your organization? See AI adoption →" data-he="מטמיעים כלי AI בארגון? להטמעת AI בארגונים ←">Rolling out AI tools across your organization? See AI adoption →</a></p>
-    <p class="hm-also hm-also--next"><a class="c-link" href="/ai-engineer/" data-href-he="/he/ai-engineer/" data-en="Looking to hire an AI engineer? Start now with an MLAIA AI engineer →" data-he="מחפשים מהנדס AI לארגון? מתחילים עכשיו עם מהנדס AI של MLAIA ←">Looking to hire an AI engineer? Start now with an MLAIA AI engineer →</a></p>
-    <p class="hm-also hm-also--next"><a class="c-link" href="/ai-evaluation/" data-href-he="/he/ai-evaluation/" data-en="Is your AI about to go live? Test it on your own cases first →" data-he="עומדים להעלות AI לאוויר? בודקים אותו קודם על המקרים שלכם ←">Is your AI about to go live? Test it on your own cases first →</a></p>
+    <p class="hm-also"><a class="c-link" href="/ai-evaluation/" data-href-he="/he/ai-evaluation/" data-en="Is your AI about to go live? Test it on your own cases first →" data-he="עומדים להעלות AI לאוויר? בודקים אותו קודם על המקרים שלכם ←">Is your AI about to go live? Test it on your own cases first →</a></p>
     <a class="c-link hm-contact-link" href="#contact" data-en="Not sure which fits? Tell us about your project ↓" data-he="לא בטוחים מה מתאים? ספרו לנו על הפרויקט ↓">Not sure which fits? Tell us about your project ↓</a>
   </div>
 </section>
@@ -842,28 +861,28 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
     </div>
     <div class="hm-marquee" data-hm-marquee>
     <ul class="hm-logos" role="list">
-      <li><a href="https://www.google.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/google.jpg" alt="Google" loading="lazy"></a></li>
-      <li><a href="https://www.elal.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/elal.png" alt="EL AL" loading="lazy"></a></li>
-      <li><a href="https://www.nice.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/nice.webp" alt="NICE" loading="lazy"></a></li>
-      <li><a href="https://www.assutaashdod.co.il/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/assuta.jpg" alt="Assuta Ashdod" loading="lazy"></a></li>
-      <li><a href="https://www.comm-it.com/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/commit.png" alt="Comm-It" loading="lazy"></a></li>
-      <li><a href="https://www.mod.gov.il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/mod.png" alt="Ministry of Defense" loading="lazy"></a></li>
-      <li><a href="https://www.partner.co.il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/partner.png" alt="Partner" loading="lazy"></a></li>
-      <li><a href="https://www.seegnal.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/seegnal.png" alt="Seegnal" loading="lazy"></a></li>
-      <li><a href="https://www.lendlord.io" target="_blank" rel="noopener noreferrer"><img src="assets/logos/lendlord.png" alt="Lendlord" loading="lazy"></a></li>
-      <li><a href="https://www.walnut.io" target="_blank" rel="noopener noreferrer"><img src="assets/logos/walnut.png" alt="Walnut" loading="lazy"></a></li>
-      <li><a href="https://www.skypulse.aero/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/skypulse.jpeg" alt="SkyPulse" loading="lazy"></a></li>
-      <li><a href="https://www.quago.io/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/quago.svg" alt="Quago" loading="lazy"></a></li>
-      <li><a href="https://www.patensee.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/patensee.webp" alt="PatenSee" loading="lazy"></a></li>
-      <li><a href="https://www.linkedin.com/company/offra-health/?originalSubdomain=il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/appscent.jpg" alt="Offra Health" loading="lazy"></a></li>
-      <li><a href="https://www.dquality.net/about" target="_blank" rel="noopener noreferrer"><img src="assets/logos/dquality.png" alt="DQuality" loading="lazy"></a></li>
-      <li><a href="https://www.alut.org.il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/effie.png" alt="Effie / ALUT" loading="lazy"></a></li>
-      <li><a href="https://ibtikar-bc.com/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/ibtikar.jpg" alt="Ibtikar BaseCamp" loading="lazy"></a></li>
-      <li><a href="https://www.innoccu.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/innoccu.jpg" alt="Innoccu" loading="lazy"></a></li>
-      <li><a href="https://medxelerator.com/" target="_blank" rel="noopener noreferrer"><img src="assets/logos/medx.jpg" alt="MedX Xelerator" loading="lazy"></a></li>
-      <li><a href="https://www.swiftduct.com" target="_blank" rel="noopener noreferrer"><img src="assets/logos/swiftduct.jpg" alt="SwiftDuct" loading="lazy"></a></li>
-      <li><a href="https://www.alut.org.il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/alut.png" alt="ALUT" loading="lazy"></a></li>
-      <li><a href="https://www.akim.org.il" target="_blank" rel="noopener noreferrer"><img src="assets/logos/akim.png" alt="Akim" loading="lazy"></a></li>
+      <li><span class="hm-logo"><img src="assets/logos/google.jpg" alt="Google" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/elal.png" alt="EL AL" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/nice.webp" alt="NICE" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/assuta.jpg" alt="Assuta Ashdod" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/commit.png" alt="Comm-It" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/mod.png" alt="Ministry of Defense" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/partner.png" alt="Partner" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/seegnal.png" alt="Seegnal" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/lendlord.png" alt="Lendlord" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/walnut.png" alt="Walnut" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/skypulse.jpeg" alt="SkyPulse" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/quago.svg" alt="Quago" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/patensee.webp" alt="PatenSee" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/appscent.jpg" alt="Offra Health" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/dquality.png" alt="DQuality" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/effie.png" alt="Effie / ALUT" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/ibtikar.jpg" alt="Ibtikar BaseCamp" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/innoccu.jpg" alt="Innoccu" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/medx.jpg" alt="MedX Xelerator" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/swiftduct.jpg" alt="SwiftDuct" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/alut.png" alt="ALUT" loading="lazy"></span></li>
+      <li><span class="hm-logo"><img src="assets/logos/akim.png" alt="Akim" loading="lazy"></span></li>
     </ul>
     </div>
     <div class="hm-logos-ctl"><button class="c-btn c-btn--ghost hm-pause" id="hm-logos-pause" type="button" aria-pressed="false" hidden>Pause logos</button></div>
@@ -952,6 +971,21 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
       <div class="faq-a"><p data-en="Yes. Audio and signal processing AI is one of MLAIA's core specializations. Services include acoustic event detection, voice analysis, noise reduction, speech recognition adaptation, real-time DSP pipelines, and ML models for industrial, defense, and medical audio applications." data-he="כן. AI לאודיו ועיבוד אותות הוא אחד מתחומי ההתמחות המרכזיים של המלאיה. השירותים כוללים זיהוי אירועים אקוסטיים, ניתוח קול, הפחתת רעש, התאמת זיהוי דיבור, צינורות DSP בזמן אמת, ומודלי ML ליישומי אודיו תעשייתיים, ביטחוניים ורפואיים.">Yes. Audio and signal processing AI is one of MLAIA's core specializations. Services include acoustic event detection, voice analysis, noise reduction, speech recognition adaptation, real-time DSP pipelines, and ML models for industrial, defense, and medical audio applications.</p></div>
     </details>
 
+    <details class="faq-item">
+      <summary class="faq-q"><span data-en="How do we start, and what does it cost?" data-he="איך מתחילים, וכמה זה עולה?">How do we start, and what does it cost?</span></summary>
+      <div class="faq-a"><p data-en="We start with one month of mapping and a pilot, with success measures set in advance. At the end of it we decide together whether to continue, and at what scope. The cost depends on that scope, and you know it before each stage starts." data-he="מתחילים מחודש אחד של מיפוי ופיילוט, עם מדדי הצלחה שנקבעים מראש. בסופו מחליטים יחד אם להמשיך, ובאיזה היקף. העלות תלויה בהיקף, ואתם יודעים אותה לפני שכל שלב מתחיל.">We start with one month of mapping and a pilot, with success measures set in advance. At the end of it we decide together whether to continue, and at what scope. The cost depends on that scope, and you know it before each stage starts.</p></div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q"><span data-en="Does our data leave the organisation?" data-he="הנתונים יוצאים מהארגון?">Does our data leave the organisation?</span></summary>
+      <div class="faq-a"><p data-en="It does not have to. The solutions can be built and run in your own cloud or on-prem, using only tools and models your organisation approved." data-he="לא חייבים. אפשר לבנות ולהריץ את הפתרונות בענן של הארגון או בשרתים שלו (on-prem), ולעבוד רק עם כלים ומודלים שאושרו אצלכם.">It does not have to. The solutions can be built and run in your own cloud or on-prem, using only tools and models your organisation approved.</p></div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q"><span data-en="Do we need to hire an AI team first?" data-he="צריך קודם לגייס צוות AI?">Do we need to hire an AI team first?</span></summary>
+      <div class="faq-a"><p data-en="No. An MLAIA AI engineer can start now and you can keep hiring in parallel. When your hire arrives, we hand over the work, code and documentation." data-he="לא. מהנדס AI של MLAIA יכול להתחיל עכשיו, ואפשר להמשיך לגייס במקביל. כשהעובד שלכם מגיע, אנחנו מעבירים לו את העבודה, הקוד והתיעוד.">No. An MLAIA AI engineer can start now and you can keep hiring in parallel. When your hire arrives, we hand over the work, code and documentation.</p></div>
+    </details>
+
     </div>
   </div>
 </section>
@@ -971,8 +1005,7 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
     <div class="c-contact__copy">
       <p class="c-kicker" data-en="Ready to Start?" data-he="מוכנים להתחיל?">Ready to Start?</p>
       <h2 class="c-h2" id="contact-h2">Let's Take Your Data<br>from Insight to Impact</h2>
-      <p data-en="Tell us about your data challenge. MLAIA — Machine Learning &amp; AI Approach — will design the solution." data-he="ספרו לנו על האתגר שלכם בתחום הנתונים. MLAIA — למידת מכונה וגישת AI — תתכנן את הפתרון.">Tell us about your data challenge. MLAIA — Machine Learning &amp; AI Approach — will design the solution.</p>
-      <p class="hm-email"><a href="mailto:yochai@mlaia.com">yochai@mlaia.com</a></p>
+      <p data-en="Send Yochai a WhatsApp message about your project, and we will set up a short call." data-he="שלחו ליוחאי הודעת ווטסאפ על הפרויקט, ונקבע שיחה קצרה.">Send Yochai a WhatsApp message about your project, and we will set up a short call.</p>
       <div class="cta-phones hm-phones">
         <a href="https://wa.me/972524846282" class="cta-phone-link" target="_blank" rel="noopener">
           <span class="cta-phone-name" data-en="Send Yochai a WhatsApp message" data-he="שלחו ליוחאי הודעת ווטסאפ">Send Yochai a WhatsApp message</span>
@@ -980,28 +1013,6 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
         </a>
       </div>
     </div>
-    <form class="cta-form c-form" id="contact-form"
-          action="https://formspree.io/f/mvzdggyq"
-          method="POST" onsubmit="handleForm(event)" aria-label="Contact us form">
-      <input type="hidden" name="practice" id="inquiry-practice" value="general">
-      <div class="cf-row c-form__row">
-        <label><span data-en="Your Name" data-he="שמך">Your Name</span><input type="text" name="name" autocomplete="name" required></label>
-        <label><span data-en="Company" data-he="חברה">Company</span><input type="text" name="company" autocomplete="organization"></label>
-      </div>
-      <label><span data-en="Email Address" data-he='כתובת דוא"ל'>Email Address</span><input type="email" name="email" autocomplete="email" required></label>
-      <label><span data-en="What's your field?" data-he="מה התחום שלכם?">What's your field?</span>
-      <select name="field" id="inquiry-field">
-        <option value="" data-en="What's your field?" data-he="מה התחום שלכם?">What's your field?</option>
-        <option value="Audio &amp; acoustics" data-practice="audio-ai" data-en="Audio &amp; acoustics" data-he="אודיו ואקוסטיקה">Audio &amp; acoustics</option>
-        <option value="Medical AI" data-practice="medical-ai" data-en="Medical AI" data-he="בינה מלאכותית רפואית">Medical AI</option>
-        <option value="Prediction &amp; forecasting" data-practice="predictive-intelligence" data-en="Prediction &amp; forecasting" data-he="חיזוי ותחזיות">Prediction &amp; forecasting</option>
-        <option value="Other" data-en="Other" data-he="אחר">Other</option>
-      </select></label>
-      <label><span data-en="Your message" data-he="ההודעה שלכם">Your message</span><textarea name="message" data-ph-en="Tell us about your project..." data-ph-he="ספרו לנו על הפרויקט שלכם..." placeholder="Tell us about your project..." rows="4"></textarea></label>
-      <div class="cf-bottom-row">
-        <button type="submit" class="cf-btn c-btn" data-en="Send Message →" data-he="שלח הודעה ←">Send Message →</button>
-      </div>
-    </form>
   </div>
 </section>
 
@@ -1078,45 +1089,6 @@ body.a11y-bigcursor,body.a11y-bigcursor *{cursor:url("data:image/svg+xml,%3Csvg 
 
 <script>
 
-function handleForm(e){
-  e.preventDefault();
-  const form=e.target;
-  const action=form.getAttribute('action');
-  // If no real Formspree ID configured, fall back to mailto
-  if(!action||action.includes('YOUR_FORMSPREE_ID')){
-    const name=form.name.value,email=form.email.value,company=form.company?form.company.value:'',field=form.field?form.field.value:'',msg=form.message.value;
-    const body=encodeURIComponent('Name: '+name+'\nCompany: '+company+'\nEmail: '+email+'\nField: '+field+'\n\n'+msg);
-    window.location.href='mailto:yochai@mlaia.com?subject='+encodeURIComponent('Project Inquiry from '+name)+'&body='+body;
-    return;
-  }
-  const btn=form.querySelector('.cf-btn');
-  btn.textContent='Sending…';btn.disabled=true;
-  fetch(action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
-    .then(r=>{
-      if(r.ok){
-        const picked=form.field&&form.field.selectedOptions[0];
-        document.dispatchEvent(new CustomEvent('mlaia-inquiry-success',{detail:{practice:(picked&&picked.dataset.practice)||new URLSearchParams(location.search).get('practice')||'general'}}));
-        form.innerHTML='<div class="cf-success">✓ Message sent! We\'ll be in touch within 24 hours.</div>';
-      } else {
-        r.json().then(d=>{
-          btn.textContent='Send Message →';btn.disabled=false;
-          alert(d.errors?d.errors.map(x=>x.message).join(', '):'Something went wrong. Please email yochai@mlaia.com directly.');
-        });
-      }
-    })
-    .catch(()=>{
-      btn.textContent='Send Message →';btn.disabled=false;
-      alert('Network error. Please email yochai@mlaia.com directly.');
-    });
-}
-
-/* Contact form: preselect "What's your field?" from ?practice= */
-(function(){
-  const f=document.getElementById('inquiry-field');if(!f)return;
-  const p=new URLSearchParams(location.search).get('practice');
-  const o=[...f.options].find(x=>x.dataset.practice&&x.dataset.practice===p);
-  if(o)o.selected=true;
-})();
 
 /* ══ MENU (below 1180px) ══ */
 (function(){
