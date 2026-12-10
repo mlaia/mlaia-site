@@ -69,6 +69,14 @@
 @media (max-width:640px){
   .a-week{grid-template-columns:1fr}
 }
+.a-pack h4{margin:18px 0 8px;font:500 11px/1.2 var(--c-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c-amber)}
+.a-pack h4.a-pack__you{color:var(--c-blue)}
+.a-pack ul{margin:0;padding-inline-start:18px;display:grid;gap:6px;font-size:var(--c-fs-small);line-height:1.5;color:var(--c-text)}
+.a-proof .c-cell p+p{margin-top:10px}
+.a-contact .c-contact__grid{grid-template-columns:1fr}
+.a-contact .c-btns{margin-top:8px}
+@media (max-width:1000px){.a-pack{grid-template-columns:1fr}}
+@media (max-width:640px){.a-contact .c-btn{width:100%;justify-content:center}}
 </style><link rel="stylesheet" href="/assets/site-shell.css"><script src="/assets/site-shell.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"MLAIA AI Adoption for Organisations","serviceType":"AI Adoption for Organisations","description":"AI adoption for organisations, from strategy to working use: use-case mapping, tool selection, an AI usage policy aligned with Israel's Privacy Protection Law Amendment 13, role-based training and pilots taken into production.","url":"https://www.mlaia.com/ai-adoption/","inLanguage":"en","areaServed":"IL","provider":{"@type":"Organization","@id":"https://www.mlaia.com/#organization","name":"MLAIA Data Science","url":"https://www.mlaia.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Our people already use ChatGPT or Copilot. What else is needed?","acceptedAnswer":{"@type":"Answer","text":"Usually three things: a clear policy, training that fits each role, and workflows built around the tool instead of ad-hoc use. We start from what you already have."}},{"@type":"Question","name":"Which tool do you recommend?","acceptedAnswer":{"@type":"Answer","text":"It depends on the team. The recommendation follows the kind of work, the systems already in use, security requirements and cost, and sometimes the answer is a mix of tools."}},{"@type":"Question","name":"Will the policy you write meet Amendment 13 of the Privacy Protection Law?","acceptedAnswer":{"@type":"Answer","text":"We write the policy to align with the requirements of Amendment 13 and with your information-security rules. We are not a law firm, so the final wording should be approved by your legal counsel and whoever owns information security in the organisation."}},{"@type":"Question","name":"Does our data leave the organisation?","acceptedAnswer":{"@type":"Answer","text":"Only as far as the policy allows. For each tool we check where data is processed and stored and which organisation-level settings it offers, and we build inside the environments you have approved."}},{"@type":"Question","name":"What do you need from us to start?","acceptedAnswer":{"@type":"Answer","text":"A contact in management, a list of the tools already in use, and time for short conversations with a few team leads. A first intro call is enough to decide whether and how to start."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MLAIA","item":"https://www.mlaia.com/"},{"@type":"ListItem","position":2,"name":"AI Adoption for Organisations","item":"https://www.mlaia.com/ai-adoption/"}]}</script>
@@ -100,13 +108,13 @@
     <h1 class="c-display" id="hero-title">AI that works in the organisation, <span class="c-accent">not just in the deck.</span></h1>
     <div class="c-hero__row">
       <div class="a-intro">
-        <p class="a-audience">For management, IT and innovation leads, mainly at Israeli companies.</p>
+        <p class="a-audience">For organisations and management teams who want their people to use AI in real work, not just see it in a slide deck.</p>
         <p>MLAIA helps organisations bring AI into everyday work, from strategy to working use. We map where AI pays off, choose the tools, write the usage policy, train the teams and take what proved itself in a pilot into production. We are a team that builds and runs AI in production, so every recommendation is checked against whether it can be built and maintained. We are builders, not slide-deck consultants.</p>
         <p class="a-inside">An MLAIA AI engineer works inside your organisation, building alongside your teams. <a class="c-link" href="/ai-engineer/">AI engineer for organisations →</a></p>
       </div>
       <div class="c-btns">
-        <a href="#contact" class="c-btn" data-track="practice_cta">Book an intro call <span aria-hidden="true">↗</span></a>
-        <a href="#engagement" class="c-btn c-btn--ghost">How an engagement runs</a>
+        <a href="https://wa.me/972524846282" class="c-btn" target="_blank" rel="noopener" data-book data-track="practice_cta">Message us on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a href="#package" class="c-btn c-btn--ghost">What each stage includes</a>
       </div>
     </div>
     <h2 class="c-specs-title">Built around your organisation</h2>
@@ -124,10 +132,55 @@
   </div>
 </section>
 
+<section class="c-sec c-sec--alt" id="package" aria-labelledby="package-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">01</span> The package</p>
+      <h2 class="c-h2" id="package-title">Stage by stage. You decide on each one separately.</h2>
+      <p class="c-lead">Each stage ends with an output and a decision. You can start with the first stage and stop after it. Each stage has a defined scope, agreed up front.</p>
+    </div>
+    <div class="c-cells a-pack">
+      <article class="c-cell"><span class="c-cell__num">Stage A</span><h3>Scoping</h3>
+        <h4>What you get</h4>
+        <ul><li>A ranked list of use cases, by value, complexity and risk.</li><li>A tool recommendation for each team.</li><li>A pilot definition: which team, which process and what counts as success.</li></ul>
+        <h4 class="a-pack__you">What you provide</h4>
+        <ul><li>A contact in management.</li><li>A list of the tools already in use.</li><li>Time for short conversations with team leads.</li></ul>
+      </article>
+      <article class="c-cell"><span class="c-cell__num">Stage B</span><h3>A pilot with success measures</h3>
+        <h4>What you get</h4>
+        <ul><li>A working solution for a defined team and process: a skill, an agent or an AI workflow.</li><li>A before-and-after measurement, against measures set in advance.</li><li>A decision that rests on your own data: continue, change or stop.</li></ul>
+        <h4 class="a-pack__you">What you provide</h4>
+        <ul><li>A team that takes part in the pilot.</li><li>Access to the systems and data the pilot needs, within what information security approves.</li><li>Someone in the organisation who owns the outcome.</li></ul>
+      </article>
+      <article class="c-cell"><span class="c-cell__num">Stage C</span><h3>Training and rollout to teams</h3>
+        <h4>What you get</h4>
+        <ul><li>An AI usage and data policy, aligned with Israel’s Privacy Protection Law and your information-security rules.</li><li>Hands-on training by role, on tasks from each team’s own work.</li><li>What worked, taken into production with permissions, monitoring, usage guides and internal ownership.</li></ul>
+        <h4 class="a-pack__you">What you provide</h4>
+        <ul><li>Team leads who make time for training.</li><li>Sign-off on the policy from legal counsel and information security.</li><li>An internal owner for each workflow that goes into production.</li></ul>
+      </article>
+    </div>
+    <p class="c-links"><a class="c-link" href="#engagement">All the steps in detail →</a> <a class="c-link" href="https://wa.me/972524846282" target="_blank" rel="noopener" data-book>Ask us on WhatsApp <span aria-hidden="true">↗</span></a></p>
+  </div>
+</section>
+
+<section class="c-sec" id="proof" aria-labelledby="proof-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">02</span> What we have done</p>
+      <h2 class="c-h2" id="proof-title">Examples from our work.</h2>
+      <p class="c-lead">Clients are not named.</p>
+    </div>
+    <div class="c-cells c-cells--2 a-proof">
+      <article class="c-cell"><h3>An AI agent for access and permission requests</h3><p>At one of our clients, access requests waited for manual handling, and it was not always clear who the right approver was. An MLAIA engineer built an agent that reads the organisation’s procedure, finds the approver and sends the request for approval. When a case is unclear, it stops and hands it to a person.</p><p>The result: less manual work for the support team, faster handling of requests, and consistent decisions with a full record in every ticket.</p><a class="c-link" href="#week">What a working week on the project looks like →</a></article>
+      <article class="c-cell"><h3>Lead prioritisation for sales teams</h3><p>At a large communications company, the sales teams wanted to know which potential customers to focus on. We built a machine-learning model that ranks leads by their likelihood to convert, based on their interaction history and behaviour.</p><p>The result: the teams moved from broad outreach to a prioritised list, and sales went up.</p><a class="c-link" href="/predictive-intelligence/#experience">Prediction models on your own data →</a></article>
+    </div>
+  </div>
+</section>
+
 <section class="c-sec" id="services" aria-labelledby="services-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">01</span> What we do</p>
+      <p class="c-kicker"><span class="c-idx">03</span> What we do</p>
       <h2 class="c-h2" id="services-title">From the map to production.</h2>
       <p class="c-lead">Start with one service or go the whole way. Each one ends with something your team can keep working with.</p>
     </div>
@@ -147,7 +200,7 @@
 <section class="c-sec c-sec--alt" id="builders" aria-labelledby="builders-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">02</span> Why MLAIA</p>
+      <p class="c-kicker"><span class="c-idx">04</span> Why MLAIA</p>
       <h2 class="c-h2" id="builders-title">Builders, not slide-deck consultants.</h2>
       <p class="c-lead">An AI strategy is only worth something once someone builds it. With us, the same team maps, recommends and builds.</p>
     </div>
@@ -163,7 +216,7 @@
 <section class="c-sec" id="roles" aria-labelledby="roles-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">03</span> The roles we fill</p>
+      <p class="c-kicker"><span class="c-idx">05</span> The roles we fill</p>
       <h2 class="c-h2" id="roles-title">New AI roles, without new headcount.</h2>
       <p class="c-lead">Organisations are adding new roles to work with AI agents, and STKI&#x27;s 2026 outlook for Israeli IT leaders lists several of them. Four are skills a partner can bring to each project. Two should stay inside your organisation.</p>
     </div>
@@ -175,7 +228,7 @@
 <section class="c-sec c-sec--alt" id="week" aria-labelledby="week-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">04</span> From the field</p>
+      <p class="c-kicker"><span class="c-idx">06</span> From the field</p>
       <h2 class="c-h2" id="week-title">An AI engineer on the inside, at a client.</h2>
       <p class="c-lead">At one of our clients, a senior MLAIA engineer with many years in development and management builds AI agents that handle access and permission requests in the organisation's service management tool. This is what the work looks like, in the engineer's own answers. The client is not named.</p>
     </div>
@@ -219,7 +272,7 @@
 <section class="c-sec" id="engagement" aria-labelledby="eng-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">05</span> How an engagement runs</p>
+      <p class="c-kicker"><span class="c-idx">07</span> How an engagement runs</p>
       <h2 class="c-h2" id="eng-title">From the map to working use.</h2>
       <p class="c-lead">Five steps, each with a clear output. You can stop after any of them.</p>
     </div>
@@ -236,7 +289,7 @@
 <section class="c-sec c-sec--alt" id="faq" aria-labelledby="faq-title">
   <div class="c-wrap">
     <div class="c-head">
-      <p class="c-kicker"><span class="c-idx">06</span> Questions buyers ask</p>
+      <p class="c-kicker"><span class="c-idx">08</span> Questions buyers ask</p>
       <h2 class="c-h2" id="faq-title">Straight answers.</h2>
     </div>
     <div class="c-faq">
@@ -244,32 +297,24 @@
       <details><summary>Which tool do you recommend?</summary><p>It depends on the team. The recommendation follows the kind of work, the systems already in use, security requirements and cost, and sometimes the answer is a mix of tools.</p></details>
       <details><summary>Will the policy you write meet Amendment 13 of the Privacy Protection Law?</summary><p>We write the policy to align with the requirements of Amendment 13 and with your information-security rules. We are not a law firm, so the final wording should be approved by your legal counsel and whoever owns information security in the organisation.</p></details>
       <details><summary>Does our data leave the organisation?</summary><p>Only as far as the policy allows. For each tool we check where data is processed and stored and which organisation-level settings it offers, and we build inside the environments you have approved.</p></details>
+      <details><summary>How do you keep our data secure?</summary><p>Data stays in the environments your organisation has approved. When information cannot leave, open models can run on-prem or in your own cloud. Each user sees only what their permissions allow. Agents get a closed list of tools, human approval for sensitive actions and an audit log.</p></details>
+      <details><summary>How much does it cost?</summary><p>It depends on the scope: how many teams, which processes and which systems. That is why we start with the scoping stage. At the end of it you know what the next stage includes. Each stage has a defined scope agreed up front, and you can stop after any stage.</p></details>
+      <details><summary>How long does AI adoption take?</summary><p>We go stage by stage. First a pilot on a defined team and process. Only when it meets its success measures do we roll out to more teams. The timeline for each stage is set together during scoping, based on your teams and systems.</p></details>
+      <details><summary>Do we need to hire new people for this?</summary><p>Not to get started. An MLAIA AI engineer works inside your organisation and builds with your existing teams. What does need to stay with you: someone who owns the outcome and signs off on risk. If you decide to hire, we keep going in parallel and hand the code, documentation and processes over to the new hire.</p></details>
       <details><summary>What do you need from us to start?</summary><p>A contact in management, a list of the tools already in use, and time for short conversations with a few team leads. A first intro call is enough to decide whether and how to start.</p></details>
     </div>
   </div>
 </section>
 
-<section class="c-contact" id="contact" aria-labelledby="contact-title">
+<section class="c-contact a-contact" id="contact" aria-labelledby="contact-title">
   <div class="c-wrap c-contact__grid">
     <div class="c-contact__copy">
       <p class="c-kicker">AI Adoption for Organisations</p>
-      <h2 class="c-h2" id="contact-title">Book an intro call about AI in your organisation.</h2>
+      <h2 class="c-h2" id="contact-title">Talk to us about AI in your organisation.</h2>
       <p>Tell us which tools you already use, which teams want to start and what is holding you back today. We’ll tell you what first step we would take.</p>
-      <p>Please don’t include confidential documents, credentials or personal information about employees or customers.</p>
-      <p class="c-mono"><a href="mailto:yochai@mlaia.com">yochai@mlaia.com</a><br>WhatsApp: <a href="https://wa.me/972524846282" target="_blank" rel="noopener">+972 52 484 6282</a></p>
+      <p>Please don’t send confidential documents, credentials or personal information about employees or customers.</p>
+      <div class="c-btns"><a href="https://wa.me/972524846282" class="c-btn" target="_blank" rel="noopener" data-book data-track="practice_cta">Message us on WhatsApp <span aria-hidden="true">↗</span></a></div>
     </div>
-    <form class="p-form c-form" action="https://formspree.io/f/mvzdggyq" method="POST">
-      <input type="hidden" name="practice" value="ai-adoption">
-      <div class="c-form__row">
-        <label>Name<input name="name" autocomplete="name" required></label>
-        <label>Company<input name="company" autocomplete="organization"></label>
-      </div>
-      <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-      <label>What you want AI to do, and for which teams<textarea name="message" required></textarea></label>
-      <p>Your inquiry is handled under our <a href="/privacy.html">Privacy Policy</a>.</p>
-      <button type="submit" class="c-btn">Request an intro call →</button>
-      <p class="p-form-status" role="status" aria-live="polite"></p>
-    </form>
   </div>
 </section>
 </main>
