@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Google Analytics 4 with Consent Mode v2: denied until the visitor accepts -->
+<script src="/assets/ga-consent.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew — Applied AI Wiki | MLAIA</title>
+<meta name="description" content="What word error rate (WER) measures, how it is computed, how it differs from character error rate, why normalisation decides the number, and what makes Hebrew speech recognition harder to score.">
+<link rel="canonical" href="https://www.mlaia.com/wiki/word-error-rate.html">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="word error rate, WER, character error rate, CER, speech recognition, ASR evaluation, Hebrew speech recognition, Hebrew transcription">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MLAIA">
+<meta property="og:title" content="Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew — Applied AI Wiki | MLAIA">
+<meta property="og:description" content="What word error rate (WER) measures, how it is computed, how it differs from character error rate, why normalisation decides the number, and what makes Hebrew speech recognition harder to score.">
+<meta property="og:url" content="https://www.mlaia.com/wiki/word-error-rate.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew — Applied AI Wiki | MLAIA">
+<meta name="twitter:description" content="What word error rate (WER) measures, how it is computed, how it differs from character error rate, why normalisation decides the number, and what makes Hebrew speech recognition harder to score.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=Martian+Mono:wdth,wght@87.5,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/mlaia-c.css">
+<link rel="stylesheet" href="/assets/c-reading.css">
+<script src="/assets/c-reading.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew",
+      "description": "What word error rate (WER) measures, how it is computed, how it differs from character error rate, why normalisation decides the number, and what makes Hebrew speech recognition harder to score.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Person",
+        "name": "Dr. Yochai Edlitz",
+        "url": "https://www.mlaia.com/#person-yochai",
+        "jobTitle": "Founder & CEO, MLAIA"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MLAIA Data Science Ltd.",
+        "url": "https://www.mlaia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mlaia.com/assets/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mlaia.com/wiki/word-error-rate.html"
+      },
+      "keywords": "word error rate, WER, character error rate, CER, speech recognition, ASR evaluation, Hebrew speech recognition, Hebrew transcription",
+      "articleSection": "Applied AI Wiki",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "MLAIA",
+        "url": "https://www.mlaia.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.mlaia.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Applied AI Wiki",
+          "item": "https://www.mlaia.com/wiki/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew",
+          "item": "https://www.mlaia.com/wiki/word-error-rate.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/site-shell.css"><script src="/assets/site-shell.js" defer></script></head>
+<body class="c-page c-reading" data-site-shell="true"><nav class="site-quick-nav" aria-label="Quick navigation"><a href="/" class="site-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span data-en="Home" data-he="בית">Home</span></a><a href="#contact" class="site-contact-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-en="Contact us" data-he="צרו קשר">Contact us</span></a></nav>
+
+<a class="skip-link c-skip" href="#main-content">Skip to main content</a>
+
+<!-- Custom cursor -->
+<div id="cd"></div>
+<div id="cr"></div>
+
+<!-- NAV -->
+<header class="c-nav" id="nav">
+  <div class="c-wrap c-nav__inner">
+    <a class="c-logo" href="../index.html">MLAIA<span class="c-logo__tag">Machine Learning &amp; AI Approach</span></a>
+    <button class="c-menu hamburger" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="c-nav-links nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#domains">Domains</a>
+      <a href="../blog.html">Blog</a>
+      <a href="index.html" aria-current="true">Wiki</a>
+      <a href="https://nextdemand.ai/" target="_blank" rel="noopener">NextDemand ↗</a>
+      <a href="https://ultrabot.ai/" target="_blank" rel="noopener">Ultrabot ↗</a>
+      <a class="c-btn" href="../index.html#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<header class="post-hero">
+  <div class="post-hero-orb"></div>
+  <div class="post-hero-inner">
+    <div class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">Wiki</a><span>/</span>Word error rate</div>
+    <div class="post-category-tag">Applied AI Wiki · Speech &amp; Audio</div>
+    <h1>Word Error Rate (WER): How to Measure Speech Recognition, Including Hebrew</h1>
+    <div class="post-meta">
+      <span>Applied AI Wiki — reference article</span><span class="post-meta-sep">—</span><span>Updated December 22, 2026</span><span class="post-meta-sep">—</span><span>MLAIA Data Science</span>
+    </div>
+  </div>
+</header>
+
+<!-- ARTICLE BODY -->
+<main id="main-content" class="post-body">
+  <div class="post-container">
+
+    <a href="index.html" class="back-link"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wiki Home</span></a>
+
+    <article class="post-content">
+      <p><strong>Word error rate (WER)</strong> is the standard measure of how far a speech-recognition transcript is from the correct one. It counts the word substitutions (S), deletions (D) and insertions (I) needed to turn the model's transcript into the reference transcript, and divides by the number of words in the reference (N): <strong>WER = (S + D + I) / N</strong>. A WER of 0% means the two transcripts match; lower is better.</p>
+
+      <h2>How it is computed</h2>
+      <p>The two transcripts are first <em>normalised</em>, then split into words and aligned with the edit-distance (Levenshtein) algorithm, which finds the smallest number of substitutions, deletions and insertions that turns one sequence into the other. Each aligned pair is either a match or one of the three error types. Because insertions are counted, WER can exceed 100% when a system adds many words that were never said.</p>
+      <p>The reference has to be right. A reference transcript is normally written or checked by a person, to written rules for spelling, numbers, names and hesitations. Errors in the reference are scored as errors of the model.</p>
+
+      <h2>WER and character error rate (CER)</h2>
+      <p><strong>Character error rate (CER)</strong> applies the same calculation to characters instead of words. One wrong letter makes a whole word wrong in WER, but costs one character in CER. CER is therefore more forgiving of small spelling and segmentation differences, and it is often reported alongside WER for languages with rich morphology or without spaces between words.</p>
+
+      <h2>Normalisation decides the number</h2>
+      <p>The same pair of transcripts can give very different WER depending on what is normalised before scoring: letter case, punctuation, how numbers are written ("twelve" or "12"), hyphenation, and filler words. Two WER figures can only be compared when they were computed on the same recordings with the same normalisation. A published figure that does not state its normalisation and test set says little about your own use.</p>
+
+      <h2>Why Hebrew needs extra care</h2>
+      <ul>
+        <li><strong>Prefix letters.</strong> The letters ו, ה, ב, ל, מ, ש and כ attach to the following word. A missed or extra prefix turns the whole word into a substitution, so Hebrew WER is harsh on errors that change a single letter. Reading CER alongside WER helps.</li>
+        <li><strong>Full and defective spelling.</strong> Hebrew is mostly written without vowels, and the same word can be written with or without the vowel letters ו and י (for example ״קיבלו״ and ״קבלו״). If the system and the transcriber spell differently, WER rises although nothing was misheard.</li>
+        <li><strong>Niqqud and final letters.</strong> References are sometimes vowelled while systems output unvowelled text, and final letter forms (ך ם ן ף ץ) can differ in edge cases. These should be removed or unified before scoring.</li>
+        <li><strong>Training data.</strong> Many speech-recognition systems are trained and benchmarked mostly on English. Results on English benchmarks do not tell you how a system handles Hebrew, Hebrew-English code switching, or your own speakers and recording conditions.</li>
+      </ul>
+
+      <h2>How to compare systems on your own audio</h2>
+      <ol>
+        <li>Collect recordings from real conditions: the phones, microphones, noise, accents and topics you will actually see.</li>
+        <li>Have a person transcribe them to agreed written rules.</li>
+        <li>Run every candidate system on the same recordings, and compute WER and CER with the same normalisation.</li>
+        <li>Look beyond the average: check names, numbers and domain terms separately, and read the errors themselves.</li>
+      </ol>
+
+      <h2>What WER does not show</h2>
+      <p>WER weighs every word the same. A wrong digit in a phone number and a dropped filler word count equally, although only one of them matters. It also says nothing about speaker labels, timing or punctuation quality. For decisions, pair WER with a short list of the errors that matter in your use case.</p>
+
+      <div class="takeaways">
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>WER = (substitutions + deletions + insertions) / reference words, after normalisation and edit-distance alignment.</li>
+          <li>CER applies the same idea to characters and is more forgiving of one-letter differences.</li>
+          <li>Normalisation choices change the number; compare systems only with the same test set and the same normalisation.</li>
+          <li>In Hebrew, prefix letters and full or defective spelling make WER harsher, so normalise carefully and read CER too.</li>
+          <li>Measure on your own recordings; English benchmark results do not carry over to Hebrew.</li>
+        </ul>
+      </div>
+
+      <p class="consult-note">Try it on your own transcripts with the free <a href="/audio-ai/lab/hebrew-wer/">Hebrew WER calculator</a> (<a href="/he/audio-ai/lab/hebrew-wer/">Hebrew version</a>), which runs in your browser. MLAIA builds speech-recognition evaluations on customers' own recordings: see <a href="/audio-ai/">Audio &amp; Acoustics</a>.</p>
+
+    </article>
+
+    <!-- Page footer nav -->
+    <div class="post-footer-nav">
+      <a href="index.html" class="back-link" style="margin-bottom:0"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All Wiki Articles</span></a>
+      <a href="/audio-ai/lab/hebrew-wer/" class="back-link" style="margin-bottom:0;flex-direction:row-reverse"><span>Hebrew WER calculator</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform:rotate(180deg)" aria-hidden="true"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<section class="site-contact" id="contact" aria-labelledby="site-contact-title"><div class="site-contact-inner"><div><p class="site-contact-kicker">MLAIA DATA SCIENCE</p><h2 id="site-contact-title">Choosing a speech-recognition<br>engine for Hebrew?</h2><p>We build a test set from your own recordings and compare engines, including open models that run on your own servers.</p><p>WhatsApp: <a href="https://wa.me/972524846282" target="_blank" rel="noopener">+972 52 484 6282</a></p></div></div></section><footer class="c-footer">
+  <div class="c-wrap">
+    <div><span>&#169; 2025 MLAIA — Machine Learning &amp; AI Approach</span></div>
+    <nav aria-label="Footer">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#domains">Domains</a>
+      <a href="../blog.html">Blog</a>
+      <a href="index.html">Wiki</a>
+      <a href="https://nextdemand.ai/" target="_blank" rel="noopener">NextDemand ↗</a>
+      <a href="https://ultrabot.ai/" target="_blank" rel="noopener">Ultrabot ↗</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/accessibility.html">Accessibility</a>
+      <a href="/terms.html">Terms</a>
+      <button type="button" data-cookie-settings>Cookie preferences</button>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* CURSOR */
+(function(){
+  const cd=document.getElementById('cd');
+  const cr=document.getElementById('cr');
+  if(!cd||!cr)return;
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{
+    mx=e.clientX;my=e.clientY;
+    cd.style.left=mx+'px';cd.style.top=my+'px';
+  });
+  (function loop(){
+    rx+=(mx-rx)*.14;ry+=(my-ry)*.14;
+    cr.style.left=rx+'px';cr.style.top=ry+'px';
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('ch'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('ch'));
+  });
+  document.addEventListener('mousedown',()=>document.body.classList.add('ck'));
+  document.addEventListener('mouseup',()=>document.body.classList.remove('ck'));
+})();
+
+/* NAV SCROLL */
+const NAV=document.getElementById('nav');
+addEventListener('scroll',()=>NAV.classList.toggle('sc',scrollY>36));
+
+/* HAMBURGER */
+(function(){
+  const btn=document.querySelector('.hamburger');
+  const links=document.querySelector('.nav-links');
+  if(!btn||!links)return;
+  btn.addEventListener('click',()=>{
+    const isOpen=links.classList.toggle('open');
+    btn.classList.toggle('open');
+    btn.setAttribute('aria-expanded',isOpen);
+    document.body.style.overflow=isOpen?'hidden':'';
+  });
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    links.classList.remove('open');
+    btn.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.style.overflow='';
+  }));
+})();
+</script>
+</body>
+</html>

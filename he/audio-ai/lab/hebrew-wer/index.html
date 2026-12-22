@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="UTF-8"><script src="/assets/ga-consent.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>מחשבון WER לעברית: כמה טעויות יש בתמלול? | MLAIA</title><meta name="description" content="מחשבון WER חינמי לעברית: מדביקים תמליל ייחוס ותמליל של מנוע תמלול, ומקבלים שיעור שגיאות מילים ותווים, עם נרמול לניקוד, אותיות סופיות וכתיב מלא. רץ בדפדפן, בלי העלאה."><meta name="robots" content="index, follow"><link rel="canonical" href="https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/"><link rel="alternate" hreflang="he" href="https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/"><link rel="alternate" hreflang="en" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"><link rel="alternate" hreflang="x-default" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"><meta property="og:title" content="מחשבון WER לעברית: כמה טעויות יש בתמלול? | MLAIA"><meta property="og:description" content="מחשבון WER חינמי לעברית: מדביקים תמליל ייחוס ותמליל של מנוע תמלול, ומקבלים שיעור שגיאות מילים ותווים, עם נרמול לניקוד, אותיות סופיות וכתיב מלא. רץ בדפדפן, בלי העלאה."><meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:url" content="https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/"><meta property="og:image" content="https://www.mlaia.com/assets/og/audio-lab-v2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.mlaia.com/assets/og/audio-lab-v2.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Heebo:wght@300..900&family=Martian+Mono:wdth,wght@87.5,300..600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/mlaia-c.css"><link rel="stylesheet" href="/assets/c-rtl.css"><script src="/assets/practice.js" defer></script><style>
+.w-hero p.w-answer{max-width:46em;font-size:19px;line-height:1.6;color:var(--c-text);margin:18px 0 0}
+.w-private{display:inline-block;margin-top:18px;padding:6px 12px;border:1px solid var(--c-rule-2);font:500 12px/1.4 var(--c-mono);color:var(--c-muted)}
+.w-tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.w-tool label.w-box{display:flex;flex-direction:column;gap:8px;font:600 15px/1.3 var(--c-body);color:var(--c-fg)}
+.w-tool textarea{min-height:170px;resize:vertical;padding:14px;font:400 17px/1.6 var(--c-body);color:var(--c-fg);background:var(--c-bg-2);border:1px solid var(--c-rule-2);border-radius:0}
+.w-tool textarea:focus{outline:2px solid var(--c-blue);outline-offset:1px}
+.w-opts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 22px;margin:0;padding:16px 0;border:0;border-top:1px solid var(--c-rule);border-bottom:1px solid var(--c-rule)}
+.w-opts legend{float:inline-start;width:100%;margin:0 0 8px;padding:0;font:500 12px/1.2 var(--c-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c-muted)}
+.w-opts label{display:flex;align-items:center;gap:8px;font-size:var(--c-fs-small);color:var(--c-text)}
+.w-opts input{width:18px;height:18px;accent-color:var(--c-blue)}
+.w-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.w-actions button{cursor:pointer}
+.w-results{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border:1px solid var(--c-rule)}
+.w-results div{padding:16px 18px;border-inline-start:1px solid var(--c-rule)}
+.w-results div:first-child{border-inline-start:0}
+.w-results dt{font:500 11px/1.3 var(--c-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--c-muted)}
+.w-results dd{margin:6px 0 0;font:800 26px/1.1 var(--c-display);color:var(--c-fg);font-variant-numeric:tabular-nums}
+.w-results .w-big dd{font-size:36px;color:var(--c-blue)}
+.w-status{grid-column:1/-1;margin:0;font-size:var(--c-fs-small);color:var(--c-muted)}
+.w-align-wrap{grid-column:1/-1}
+.w-align-wrap h3{margin:0 0 6px;font:600 18px/1.3 var(--c-display);color:var(--c-fg)}
+.w-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 12px;font-size:13px;color:var(--c-muted)}
+.w-legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-inline-end:6px;vertical-align:-1px}
+.w-legend .k-sub::before{background:#f0a830}.w-legend .k-del::before{background:#e5484d}.w-legend .k-ins::before{background:var(--c-blue)}
+#wer-align{display:flex;flex-wrap:wrap;gap:8px 6px;max-height:340px;overflow:auto;padding:14px;background:var(--c-bg-2);border:1px solid var(--c-rule)}
+.wer-pair{display:inline-flex;flex-direction:column;align-items:center;padding:3px 7px;font-size:15px;line-height:1.35;border-bottom:3px solid transparent}
+.wer-pair span+span{color:var(--c-muted);font-size:13px}
+.wer-ok span+span{visibility:hidden}
+.wer-sub{border-color:#f0a830}.wer-del{border-color:#e5484d}.wer-ins{border-color:var(--c-blue)}
+.w-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--c-rule)}
+.w-steps article{padding:24px 22px 24px 0}
+.w-steps h3{margin:10px 0 8px;font:600 19px/1.3 var(--c-display);color:var(--c-fg)}
+.w-steps p{margin:0;font-size:var(--c-fs-small);color:var(--c-text);line-height:1.55}
+.w-steps b{font:500 12px/1 var(--c-mono);color:var(--c-blue)}
+@media (max-width:900px){.w-tool{grid-template-columns:1fr}.w-results{grid-template-columns:repeat(3,minmax(0,1fr))}.w-results div:nth-child(4){border-inline-start:0}.w-results div:nth-child(n+4){border-top:1px solid var(--c-rule)}.w-steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.w-results{grid-template-columns:1fr 1fr}.w-results div{border-top:1px solid var(--c-rule)}.w-results div:nth-child(odd){border-inline-start:0}.w-results div:nth-child(4){border-inline-start:1px solid var(--c-rule)}.w-results div:nth-child(-n+2){border-top:0}.w-steps{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/assets/site-shell.css"><script src="/assets/site-shell.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "מחשבון WER לעברית: כמה טעויות יש בתמלול?", "description": "מחשבון WER חינמי לעברית: מדביקים תמליל ייחוס ותמליל של מנוע תמלול, ומקבלים שיעור שגיאות מילים ותווים, עם נרמול לניקוד, אותיות סופיות וכתיב מלא. רץ בדפדפן, בלי העלאה.", "url": "https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/", "inLanguage": "he", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ILS"}, "provider": {"@type": "Organization", "@id": "https://www.mlaia.com/#organization", "name": "MLAIA Data Science", "url": "https://www.mlaia.com/"}}</script><script src="/assets/wer-tool.js" defer></script>
+</head>
+<body class="practice-page engineer c-page" data-practice="hebrew-wer" data-site-shell="true">
+<nav class="site-quick-nav" aria-label="ניווט מהיר"><a href="/?lang=he" class="site-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span data-en="Home" data-he="בית">בית</span></a><a href="#contact" class="site-contact-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-en="Contact us" data-he="צרו קשר">צרו קשר</span></a></nav>
+<a class="c-skip" href="#main">דילוג לתוכן הראשי</a>
+<header class="c-nav">
+  <div class="c-wrap c-nav__inner">
+    <a class="c-logo" href="/?lang=he">MLAIA</a>
+    <button class="p-menu c-menu" type="button" aria-expanded="false" aria-controls="practice-nav">תפריט</button>
+    <nav class="p-nav-links c-nav-links" id="practice-nav" aria-label="ניווט ראשי">
+      <a href="/he/audio-ai/">אודיו ואקוסטיקה</a>
+      <a href="/he/medical-ai/">AI רפואי</a>
+      <a href="/he/predictive-intelligence/">חיזוי וניתוח סיבתי</a>
+      <a href="/he/ai-adoption/">הטמעת AI</a>
+      <a href="/blog.html">תובנות</a>
+      <a href="/audio-ai/lab/hebrew-wer/" hreflang="en" lang="en">English</a>
+      <a class="c-btn" href="https://wa.me/972524846282" target="_blank" rel="noopener">ווטסאפ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="c-hero w-hero" aria-labelledby="hero-title">
+  <div class="c-wrap c-hero__copy">
+    <nav class="c-crumb" aria-label="פירורי לחם"><a href="/?lang=he">MLAIA</a> / <a href="/he/audio-ai/">אודיו ואקוסטיקה</a> / <span>מחשבון WER לעברית</span></nav>
+    <p class="c-kicker">כלי חינמי · דיבור ותמלול</p>
+    <h1 class="c-display" id="hero-title">מחשבון WER לעברית: <span class="c-accent">כמה טעויות יש בתמלול?</span></h1>
+    <p class="w-answer">WER (Word Error Rate, שיעור שגיאות מילים) הוא מספר ההחלפות, ההשמטות וההוספות שצריך כדי להפוך את תמליל המודל לתמליל הנכון, חלקי מספר המילים בתמליל הנכון. הדביקו תמליל ייחוס שאדם בדק ותמליל של מנוע תמלול, ובחרו איך לנרמל את העברית לפני ההשוואה.</p>
+    <p class="w-private">החישוב רץ בדפדפן שלכם. הטקסט לא נשלח לשום מקום.</p>
+  </div>
+</section>
+
+<section class="c-sec" id="calculator" aria-labelledby="tool-title">
+  <div class="c-wrap">
+    <div class="c-head">
+      <p class="c-kicker"><span class="c-idx">01</span> המחשבון</p>
+      <h2 class="c-h2" id="tool-title">הדביקו שני תמלילים.</h2>
+    </div>
+    <div class="w-tool" data-wer-tool>
+      <label class="w-box">תמליל ייחוס (הנכון)<textarea id="wer-ref" dir="auto" spellcheck="false" placeholder="הדביקו כאן תמליל שאדם בדק"></textarea></label>
+      <label class="w-box">תמליל המודל<textarea id="wer-hyp" dir="auto" spellcheck="false" placeholder="הדביקו כאן את הפלט של מנוע התמלול"></textarea></label>
+      <fieldset class="w-opts"><legend>נרמול לפני ההשוואה</legend><label><input type="checkbox" id="wer-niqqud" checked> להסיר ניקוד וטעמים</label><label><input type="checkbox" id="wer-punct" checked> להסיר פיסוק, גרשיים ומקף</label><label><input type="checkbox" id="wer-finals"> לאחד אותיות סופיות (ם=מ)</label><label><input type="checkbox" id="wer-matres"> להתעלם מ-ו׳ ו-י׳ באמצע מילה (כתיב מלא/חסר, בקירוב)</label><label><input type="checkbox" id="wer-case" checked> אותיות לטיניות קטנות</label></fieldset>
+      <div class="w-actions"><button type="button" class="c-btn" id="wer-sample" data-ref="הַמּוֹדֶל תִּמְלֵל את הישיבה של צוות המכירות ביום שלישי, וכל המשתתפים קיבלו סיכום קצר." data-hyp="אז המודל תמלל את הישיבה של צוות מכירות ביום שישי וכל המשתתפים קבלו סיכום קצר">טעינת דוגמה</button><button type="button" class="c-btn c-btn--ghost" id="wer-clear">ניקוי</button></div>
+      <dl class="w-results" aria-live="polite">
+        <div class="w-big"><dt>WER</dt><dd id="wer-wer">—</dd></div>
+        <div><dt>CER (תווים)</dt><dd id="wer-cer">—</dd></div>
+        <div><dt>החלפות</dt><dd id="wer-s">—</dd></div>
+        <div><dt>השמטות</dt><dd id="wer-d">—</dd></div>
+        <div><dt>הוספות</dt><dd id="wer-i">—</dd></div>
+        <div><dt>מילים בייחוס</dt><dd id="wer-n">—</dd></div>
+      </dl>
+      <p class="w-status" id="wer-status" role="status"></p>
+      <div class="w-align-wrap">
+        <h3>היישור, מילה מול מילה</h3>
+        <p class="w-legend"><span class="k-sub">החלפה</span><span class="k-del">השמטה (חסרה במודל)</span><span class="k-ins">הוספה (מיותרת במודל)</span><span>למעלה: ייחוס. למטה: מודל. המילים מוצגות אחרי הנרמול.</span></p>
+        <div id="wer-align" dir="auto"></div>
+      </div>
+      <noscript>המחשבון צריך JavaScript.</noscript>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec c-sec--alt" id="why-hebrew" aria-labelledby="why-title">
+  <div class="c-wrap c-split">
+    <div class="c-split__head"><p class="c-kicker"><span class="c-idx">02</span> למה עברית שונה</p><h2 class="c-h2" id="why-title">WER בעברית לא מתנהג כמו באנגלית.</h2></div>
+    <div class="c-prose"><p>רוב התוצאות שמתפרסמות על מנועי תמלול נמדדות באנגלית. בעברית אותו מנוע יכול להתנהג אחרת לגמרי, והמספר שמתקבל תלוי גם בהחלטות על כתיב, ולא רק באיכות המנוע.</p><p><strong>אותיות שימוש.</strong> ו׳, ה׳, ב׳, ל׳, מ׳, ש׳ ו-כ׳ נצמדות למילה. ״המכירות״ מול ״מכירות״ היא החלפה של מילה שלמה, גם כשההבדל הוא אות אחת. לכן כדאי להסתכל גם על CER, שיעור השגיאות ברמת התו.</p><p><strong>כתיב מלא וחסר.</strong> ״קיבלו״ ו״קבלו״ הן אותה מילה. אם המנוע כותב בכתיב אחר מהמתמלל, WER עולה בלי שהתמלול באמת גרוע יותר. האפשרות להתעלם מ-ו׳ ו-י׳ באמצע מילה היא קירוב גס, ולכן היא כבויה כברירת מחדל.</p><p><strong>ניקוד, סופיות ופיסוק.</strong> רוב המנועים כותבים בלי ניקוד, אבל תמלילי ייחוס לפעמים מנוקדים. הסרת ניקוד ופיסוק לפני ההשוואה היא כמעט תמיד הבחירה הנכונה.</p><p><strong>שמות, מספרים ומונחים.</strong> שם של מוצר, מספר טלפון או מונח מקצועי הם בדיוק המקומות שבהם תמלול שגוי עולה הכי הרבה, ו-WER כללי לא מראה אותם בנפרד. כדאי לבדוק אותם גם ברשימה נפרדת.</p>
+      <p class="c-links"><a class="c-link" href="/wiki/word-error-rate.html">מה זה WER ואיך מודדים אותו (באנגלית) ←</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec" id="compare-engines" aria-labelledby="how-title">
+  <div class="c-wrap">
+    <div class="c-head"><p class="c-kicker"><span class="c-idx">03</span> לפני שבוחרים מנוע</p><h2 class="c-h2" id="how-title">איך משווים מנועי תמלול לעברית.</h2></div>
+    <div class="w-steps"><article><b>01</b><h3>הקלטות מהשטח</h3><p>אוסף הקלטות מהתנאים האמיתיים שלכם: הטלפון, המיקרופון, הרעש והדוברים שלכם.</p></article><article><b>02</b><h3>תמליל שאדם בדק</h3><p>מתמלל אנושי כותב את התמליל הנכון לפי כללים מוסכמים: כתיב, מספרים, שמות.</p></article><article><b>03</b><h3>אותו נרמול לכולם</h3><p>מריצים את כל המנועים על אותן הקלטות, ומחשבים WER ו-CER עם אותן הגדרות נרמול.</p></article><article><b>04</b><h3>מעבר למספר אחד</h3><p>בודקים בנפרד שמות, מספרים ומונחים, ומסתכלים על הטעויות עצמן, לא רק על הממוצע.</p></article></div>
+  </div>
+</section>
+
+<section class="c-sec c-sec--alt" id="faq" aria-labelledby="faq-title">
+  <div class="c-wrap">
+    <div class="c-head"><p class="c-kicker"><span class="c-idx">04</span> שאלות נפוצות</p><h2 class="c-h2" id="faq-title">תשובות קצרות.</h2></div>
+    <div class="c-faq"><details><summary>מה זה WER?</summary><p>WER הוא שיעור שגיאות המילים: (החלפות + השמטות + הוספות) חלקי מספר המילים בתמליל הייחוס. 0% אומר שהתמליל זהה לייחוס אחרי הנרמול. ככל שהמספר נמוך יותר, התמלול קרוב יותר לנכון.</p></details><details><summary>מה ההבדל בין WER ל-CER?</summary><p>CER מחשב את אותו דבר ברמת התו במקום ברמת המילה. בעברית, שבה אות שימוש אחת הופכת מילה שלמה לשגויה, CER נותן תמונה מאוזנת יותר. כדאי לדווח על שניהם.</p></details><details><summary>למה WER יכול לעבור 100%?</summary><p>כי הוספות נספרות גם הן. אם המנוע ״ממציא״ הרבה מילים שלא נאמרו, מספר השגיאות יכול להיות גדול ממספר המילים בייחוס.</p></details><details><summary>הטקסט שלי נשלח לשרת?</summary><p>לא. החישוב רץ כולו בדפדפן שלכם, והטקסט לא נשמר ולא נשלח. בכל זאת, אל תדביקו מידע רגיש שאינכם רשאים לעבד.</p></details></div>
+    <p class="c-links"><a class="c-link" href="/audio-ai/lab/">המעבדה של האודיו (באנגלית) ←</a> <a class="c-link" href="/he/audio-ai/">אודיו ואקוסטיקה ←</a></p>
+  </div>
+</section>
+
+<section class="c-contact" id="contact" aria-labelledby="contact-title">
+  <div class="c-wrap c-contact__grid">
+    <div class="c-contact__copy">
+      <p class="c-kicker">דיבור ותמלול</p>
+      <h2 class="c-h2" id="contact-title">צריכים לבחור מנוע תמלול לעברית?</h2>
+      <p>אנחנו בונים סט בדיקה מההקלטות שלכם ומשווים מנועים, כולל מודלים פתוחים שרצים אצלכם. שלחו הודעת ווטסאפ ונקבע שיחה.</p>
+      <p class="c-mono">ווטסאפ: <a href="https://wa.me/972524846282" target="_blank" rel="noopener" class="ltr">+972 52 484 6282</a></p>
+    </div>
+    <div class="c-btns"><a href="https://wa.me/972524846282" class="c-btn" target="_blank" rel="noopener">שלחו ליוחאי הודעת ווטסאפ <span aria-hidden="true">↖</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="c-footer">
+  <div class="c-wrap">
+    <div>© 2026 MLAIA Data Science · ישראל · עובדים עם לקוחות בכל העולם</div>
+    <nav aria-label="כותרת תחתונה">
+      <a href="/?lang=he#about">אודות MLAIA</a>
+      <a href="/privacy.html">פרטיות</a>
+      <a href="/accessibility.html">נגישות</a>
+      <a href="/terms.html">תנאי שימוש</a>
+      <button type="button" class="p-cookie-settings">העדפות עוגיות</button>
+    </nav>
+  </div>
+</footer>
+<div class="p-consent c-consent" hidden role="dialog" aria-label="העדפות עוגיות">
+  <p>אנליטיקה אופציונלית עוזרת לנו להבין כיצד משתמשים באתר. אפשר לסרב לאנליטיקה ועדיין להשתמש בכל תכונות האתר. <a href="/privacy.html">מדיניות הפרטיות</a></p>
+  <div class="c-btns">
+    <button class="c-btn" type="button" data-consent="yes">אישור אנליטיקה</button>
+    <button class="c-btn c-btn--ghost" type="button" data-consent="no">סירוב</button>
+  </div>
+</div>
+</body>
+</html>
