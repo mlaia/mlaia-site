@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://www.mlaia.com/he/audio-ai/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mlaia.com/audio-ai/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.mlaia.com/audio-ai/lab/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,6 +73,24 @@
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mlaia.com/audio-ai/lab/hebrew-wer/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"/>
+  </url>
+  <url>
+    <loc>https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mlaia.com/audio-ai/lab/hebrew-wer/"/>
   </url>
   <url>
     <loc>https://www.mlaia.com/audio-ai/beamforming-microphone-arrays/</loc>
@@ -441,7 +459,7 @@
   <!-- Applied AI Wiki -->
   <url>
     <loc>https://www.mlaia.com/wiki/index.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -494,6 +512,13 @@
   <url>
     <loc>https://www.mlaia.com/wiki/forward-deployed-engineer.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.mlaia.com/wiki/word-error-rate.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
