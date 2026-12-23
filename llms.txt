@@ -99,6 +99,8 @@ Helping organisations put AI to work: mapping where AI pays off, choosing tools,
 - [מהנדס AI לארגון](https://www.mlaia.com/he/ai-engineer/) — the AI engineer page in Hebrew (the main version)
 - [AI Evaluation: Test Sets, Baselines and Monitoring](https://www.mlaia.com/ai-evaluation/) — evaluating an AI system on the organisation's own cases before and after launch: a test set with known answers, a baseline to beat, and monitoring in production
 - [בדיקת AI לפני ואחרי ההשקה](https://www.mlaia.com/he/ai-evaluation/) — the AI evaluation page in Hebrew (the main version)
+- [Hebrew RAG Test: Three Open Models Compared](https://www.mlaia.com/ai-evaluation/hebrew-rag/) — MLAIA's own test (run 2026-12-22) of how Qwen3 14B, Gemma 4 12B and gpt-oss-20b answer in Hebrew from documents: combining facts, conflicting sources, false premises and questions with no answer; every answer and the method are on the page, and it names no overall winner
+- [RAG בעברית: בדיקה של שלושה מודלים פתוחים](https://www.mlaia.com/he/ai-evaluation/hebrew-rag/) — the Hebrew RAG test in Hebrew
 
 ## Related Sites
 

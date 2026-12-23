@@ -11,7 +11,7 @@
     <language>en</language>
     <managingEditor>yochai@mlaia.com (Dr. Yochai Edlitz)</managingEditor>
     <webMaster>yochai@mlaia.com (Dr. Yochai Edlitz)</webMaster>
-    <lastBuildDate>Sat, 31 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.mlaia.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.mlaia.com/assets/og-image.png</url>
@@ -19,6 +19,15 @@
       <link>https://www.mlaia.com/blog.html</link>
     </image>
 
+    <item>
+      <title>Hebrew RAG Test: Three Open Models Compared</title>
+      <link>https://www.mlaia.com/ai-evaluation/hebrew-rag/</link>
+      <guid isPermaLink="true">https://www.mlaia.com/ai-evaluation/hebrew-rag/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Dr. Yochai Edlitz</dc:creator>
+      <category>AI Evaluation</category>
+      <description><![CDATA[How Qwen3, Gemma 4 and gpt-oss answer in Hebrew from documents: combining facts, conflicting sources, false premises and missing answers. Method included.]]></description>
+    </item>
     <item>
       <title>Music AI in 2026: Generation, Separation, and the Copyright Minefield</title>
       <link>https://www.mlaia.com/blog-music-ai.html</link>
