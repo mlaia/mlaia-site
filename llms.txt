@@ -40,6 +40,7 @@ Signal processing combined with machine learning: audio event detection, noise r
   - [Bearing fault vibration analysis demo](https://www.mlaia.com/audio-ai/lab/bearing-fault-vibration/) — envelope analysis reveals the BPFO line the raw spectrum hides
   - [Sound event detection demo](https://www.mlaia.com/audio-ai/lab/sound-event-detection/) — energy detector feature and threshold vs hits, misses and false alarms
   - [Spectral subtraction speech enhancement demo](https://www.mlaia.com/audio-ai/lab/speech-enhancement/) — noise reduction vs distortion and musical noise
+  - [Hebrew WER calculator](https://www.mlaia.com/audio-ai/lab/hebrew-wer/) — free word and character error rate for a Hebrew reference and a speech-recognition transcript, with niqqud, final-letter and spelling normalisation; runs in the browser, nothing is uploaded ([Hebrew](https://www.mlaia.com/he/audio-ai/lab/hebrew-wer/))
 - [Beamforming vs Single-Microphone Noise Reduction](https://www.mlaia.com/audio-ai/beamforming-vs-single-mic-noise-reduction/) — what each separates, hardware and data needs, latency, failure modes, how to choose
 - [Deep Learning vs Classical DSP Noise Suppression](https://www.mlaia.com/audio-ai/deep-learning-vs-classical-dsp-noise-suppression/) — neural suppression vs spectral subtraction, Wiener and adaptive filters: latency, compute, unseen noise, artefacts, when a hybrid wins
 - [Sound event detection: how it works, how it is measured, and a demo you can run](https://www.mlaia.com/audio-ai/sound-event-detection/) — features, threshold and post-processing; event-based F1, false alarms per hour and latency; classical detector vs neural model; links the interactive detector demo
@@ -135,6 +136,7 @@ Neutral, encyclopedic reference articles on applied AI topics (Applied AI & Data
 - [Causal Inference in Healthcare and Medical AI](https://www.mlaia.com/wiki/causal-inference-healthcare.html) — Confounding by indication, immortal time bias, target trial emulation, propensity scores, why feature importance is not a treatment effect
 - [Uplift Modeling](https://www.mlaia.com/wiki/uplift-modeling.html) — The four customer types, two-model and S-, T-, X-learner approaches, Qini and uplift curves, the randomized holdout required, failure modes
 - [What Is a Forward Deployed Engineer (FDE)?](https://www.mlaia.com/wiki/forward-deployed-engineer.html) — What an FDE is, where the role came from, what to settle before engaging one, and how it compares with in-house AI teams
+- [Word Error Rate (WER)](https://www.mlaia.com/wiki/word-error-rate.html) — What WER measures and how it is computed, how it differs from character error rate, why normalisation decides the number, and what makes Hebrew speech recognition harder to score
 
 ## Blog Posts & Technical Content
 
